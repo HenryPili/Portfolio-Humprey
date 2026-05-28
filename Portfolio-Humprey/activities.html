@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activities & Quizzes | Humprey Colombo</title>
+  <meta name="description" content="Explore Humprey Colombo's academic quizzes, written tasks, and interactive web projects, complete with detailed growth highlights and a live interactive quiz mini-game.">
+  
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/activities.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Custom Mouse Cursor Follower -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- NAVIGATION HEADER -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        H.COLOMBO<span class="logo-dot"></span>
+      </a>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="activities.html">Activities & Quizzes</a></li>
+        <li><a href="exams.html">Milestones & Exams</a></li>
+        <li><button class="nav-cta" onclick="window.location.href='index.html#contact'">Get In Touch</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ACTIVITIES HERO / HEADER -->
+    <section class="activities-hero">
+      <div class="glow-sphere sphere-1"></div>
+      <div class="glow-sphere sphere-2"></div>
+      
+      <div class="activities-hero-container reveal">
+        <span class="ac-badge"><i class="fa-solid fa-graduation-cap"></i> COURSE LAB WORK</span>
+        <h1>Academic <span class="text-gradient-red">Showcase</span></h1>
+        <p class="ac-desc">
+          An interactive records index containing quizzes, written assignments, and functional coding projects built throughout the web curriculum. Filter through my deliverables below to review code details, scores, and personal growth highlights.
+        </p>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE GALLERY SECTION -->
+    <section class="section gallery-section">
+      <!-- Filter Tabs -->
+      <div class="gallery-filters reveal">
+        <button class="filter-btn active" data-filter="all">All Deliverables</button>
+        <button class="filter-btn" data-filter="quiz">Interactive Quizzes</button>
+        <button class="filter-btn" data-filter="written">Written Tasks</button>
+        <button class="filter-btn" data-filter="project">Mini Projects</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid" id="galleryGrid">
+        
+        <!-- Deliverable 1: HTML Written Task -->
+        <div class="gallery-item glass-panel reveal" data-category="written">
+          <div class="card-media">
+            <div class="media-overlay"><i class="fa-solid fa-file-lines"></i></div>
+            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&q=80&w=600" alt="Written Task 1 Thumbnail" class="card-img">
+            <span class="category-badge badge-written">Written Task</span>
+          </div>
+          <div class="card-body">
+            <h3>Written Task 1: Semantic Markup Principles</h3>
+            <p class="card-desc">An extensive analytical report investigating HTML5 structural elements, SEO metadata standards, and accessible hierarchy systems.</p>
+            
+            <div class="growth-block">
+              <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth</span>
+              <p class="growth-text">"Learned to abandon generic nested structures in favor of SEO-friendly semantic tags, improving readability and assistive technology access."</p>
+            </div>
+            
+            <div class="card-footer">
+              <span class="card-date"><i class="fa-regular fa-calendar"></i> Week 2</span>
+              <span class="card-tag">HTML5 / SEO</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deliverable 2: Flexbox vs Grid Quiz -->
+        <div class="gallery-item glass-panel reveal" data-category="quiz" data-quiz-id="q1">
+          <div class="card-media">
+            <div class="media-overlay"><i class="fa-solid fa-play"></i></div>
+            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&q=80&w=600" alt="Quiz 1 Thumbnail" class="card-img">
+            <span class="category-badge badge-quiz">Quiz Review</span>
+            <span class="score-badge">10 / 10</span>
+          </div>
+          <div class="card-body">
+            <h3>Quiz 1: Advanced CSS Positioning & Layouts</h3>
+            <p class="card-desc">A conceptual examination evaluating relative alignment strategies, CSS flex items, responsive grid tracks, and breakpoints.</p>
+            
+            <div class="growth-block">
+              <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth</span>
+              <p class="growth-text">"Gained complete mastery over relative flex scaling and track sizing inside CSS Grid, unlocking responsive alignment without script calculations."</p>
+            </div>
+            
+            <div class="card-footer">
+              <span class="card-date"><i class="fa-regular fa-calendar"></i> Week 4</span>
+              <span class="quiz-action-indicator">Click to Review <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deliverable 3: JS Theory Written Task -->
+        <div class="gallery-item glass-panel reveal" data-category="written">
+          <div class="card-media">
+            <div class="media-overlay"><i class="fa-solid fa-file-lines"></i></div>
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=600" alt="Written Task 2 Thumbnail" class="card-img">
+            <span class="category-badge badge-written">Written Task</span>
+          </div>
+          <div class="card-body">
+            <h3>Written Task 2: JavaScript DOM & Event Bubbling</h3>
+            <p class="card-desc">A theoretical breakdown of the browser’s parsing engine, event delegation design patterns, and asynchronous loops.</p>
+            
+            <div class="growth-block">
+              <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth</span>
+              <p class="growth-text">"Learned the physics of event bubbling and capture, enabling me to handle listeners at a parent level to drastically save memory cells."</p>
+            </div>
+            
+            <div class="card-footer">
+              <span class="card-date"><i class="fa-regular fa-calendar"></i> Week 6</span>
+              <span class="card-tag">JavaScript ES6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deliverable 4: Pricing Table Project -->
+        <div class="gallery-item glass-panel reveal" data-category="project">
+          <div class="card-media">
+            <div class="media-overlay"><i class="fa-solid fa-laptop-code"></i></div>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=600" alt="Mini Project 1 Thumbnail" class="card-img">
+            <span class="category-badge badge-project">Mini Project</span>
+          </div>
+          <div class="card-body">
+            <h3>Project 1: Glassmorphic Pricing Interface</h3>
+            <p class="card-desc">An interactive pricing layout showcasing subtle linear glass backgrounds, toggle animations, and responsive pricing grids.</p>
+            
+            <div class="growth-block">
+              <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth</span>
+              <p class="growth-text">"Integrated JS dynamic class swaps with standard CSS flex layouts, perfecting sliding hover states and responsive card scaling."</p>
+            </div>
+            
+            <div class="card-footer">
+              <span class="card-date"><i class="fa-regular fa-calendar"></i> Week 7</span>
+              <span class="card-tag">HTML / CSS / JS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deliverable 5: JS Form Event Quiz -->
+        <div class="gallery-item glass-panel reveal" data-category="quiz" data-quiz-id="q2">
+          <div class="card-media">
+            <div class="media-overlay"><i class="fa-solid fa-play"></i></div>
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600" alt="Quiz 2 Thumbnail" class="card-img">
+            <span class="category-badge badge-quiz">Quiz Review</span>
+            <span class="score-badge">9 / 10</span>
+          </div>
+          <div class="card-body">
+            <h3>Quiz 2: DOM Manipulation & Form Verification</h3>
+            <p class="card-desc">An evaluation covering asynchronous inputs, validating email addresses on submission, and managing real-time dynamic error labels.</p>
+            
+            <div class="growth-block">
+              <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth</span>
+              <p class="growth-text">"Discovered how to hook into keypress intervals to validate credentials asynchronously, preventing broken data pipelines."</p>
+            </div>
+            
+            <div class="card-footer">
+              <span class="card-date"><i class="fa-regular fa-calendar"></i> Week 9</span>
+              <span class="quiz-action-indicator">Click to Review <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deliverable 6: Custom Alarm Clock Project -->
+        <div class="gallery-item glass-panel reveal" data-category="project">
+          <div class="card-media">
+            <div class="media-overlay"><i class="fa-solid fa-laptop-code"></i></div>
+            <img src="https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&q=80&w=600" alt="Mini Project 2 Thumbnail" class="card-img">
+            <span class="category-badge badge-project">Mini Project</span>
+          </div>
+          <div class="card-body">
+            <h3>Project 2: Cyberpunk Clock & Alarms Console</h3>
+            <p class="card-desc">A neon-lit browser alarm utility utilizing timing loops, standard browser audio playback engines, and greeting configurations.</p>
+            
+            <div class="growth-block">
+              <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth</span>
+              <p class="growth-text">"Gained clear understanding of JS setInterval ticks, standard audio object constructors, and real-time element re-rendering loops."</p>
+            </div>
+            
+            <div class="card-footer">
+              <span class="card-date"><i class="fa-regular fa-calendar"></i> Week 10</span>
+              <span class="card-tag">HTML / CSS / JS</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- INTERACTIVE MODAL OVERLAY (QUIZ REVIEW / CHALLENGE GAME) -->
+  <div class="quiz-modal" id="quizModal" role="dialog" aria-modal="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content glass-panel" id="modalContent">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Quiz Modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <!-- Modal Inner Loader (dynamic contents get loaded here) -->
+      <div id="modalInner"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>H.COLOMBO<span class="logo-dot"></span></h3>
+        <p class="footer-desc">
+          Engineering creative frontend solutions, blending digital artistry with educational milestones. Exploring the boundaries of CSS and JavaScript.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="activities.html">Activities & Quizzes</a></li>
+          <li><a href="exams.html">Milestones & Exams</a></li>
+          <li><a href="index.html#about">Blueprint</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>Quick Intel</h4>
+        <p><i class="fa-solid fa-envelope"></i> humprey.colombo@gmail.com</p>
+        <p><i class="fa-solid fa-user-clock"></i> 20 Years Old</p>
+        <p><i class="fa-solid fa-crosshairs"></i> Valorant Fanatic</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Humprey Colombo. Crafted with pure HTML, CSS, and JS.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Protocol</a>
+        <a href="#">Security Nodes</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page Specific Script -->
+  <script src="js/activities.js"></script>
+  <!-- Global Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>

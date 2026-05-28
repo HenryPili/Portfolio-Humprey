@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milestones & Exams | Humprey Colombo</title>
+  <meta name="description" content="Explore Humprey Colombo's Midterm and Final Exam achievements, including the Flight Booking System and Valorant Stats Tracker, complete with an interactive growth chart.">
+  
+  <!-- Global Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Page Specific Stylesheet -->
+  <link rel="stylesheet" href="css/exams.css">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Custom Mouse Cursor Follower -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- NAVIGATION HEADER -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        H.COLOMBO<span class="logo-dot"></span>
+      </a>
+      
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="activities.html">Activities & Quizzes</a></li>
+        <li><a href="exams.html">Milestones & Exams</a></li>
+        <li><button class="nav-cta" onclick="window.location.href='index.html#contact'">Get In Touch</button></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- EXAMS HERO -->
+    <section class="exams-hero">
+      <div class="glow-sphere sphere-1"></div>
+      <div class="glow-sphere sphere-2"></div>
+      
+      <div class="exams-hero-container reveal">
+        <span class="ex-badge"><i class="fa-solid fa-trophy"></i> MAJOR MILESTONES</span>
+        <h1>Exams & <span class="text-gradient-cyan">Achievements</span></h1>
+        <p class="ex-desc">
+          Review the peak moments of my semester. Below are deep-dive breakdowns of my Midterm and Final Exam milestones, accompanied by an interactive skills progression matrix and a final performance simulator.
+        </p>
+      </div>
+    </section>
+
+    <!-- TIMELINE SHOWCASE SECTION -->
+    <section class="section timeline-section">
+      <div class="timeline-container">
+        <div class="timeline-line"></div>
+        
+        <!-- Midterm Milestone -->
+        <div class="timeline-block reveal">
+          <div class="timeline-dot dot-midterm"><i class="fa-solid fa-anchor"></i></div>
+          
+          <div class="timeline-card glass-panel">
+            <div class="t-card-header">
+              <span class="category-badge badge-quiz">MIDTERM MILESTONE</span>
+              <span class="score-badge">96 / 100</span>
+            </div>
+            
+            <div class="t-card-body">
+              <h2 class="text-gradient-red">Midterm Project: Philippine Flight Booking Site</h2>
+              <p class="t-desc">
+                Engineered a comprehensive, multi-page flight booking experience based on native Philippine airliner branding. The application includes a multi-step user selection workflow:
+              </p>
+              
+              <ul class="t-bullets">
+                <li><i class="fa-solid fa-circle-check text-gradient-cyan"></i> <strong>Interactive Seating Module:</strong> Dynamic grid seating mapping, updating coordinates in real-time as users select/remove spots.</li>
+                <li><i class="fa-solid fa-circle-check text-gradient-cyan"></i> <strong>Passenger Registry forms:</strong> Form state management utilizing DOM fields, storing passenger lists prior to ticketing.</li>
+                <li><i class="fa-solid fa-circle-check text-gradient-cyan"></i> <strong>Interactive Booking Receipt:</strong> Automatic pricing breakdown including base fares, baggage weights, and seat selections.</li>
+              </ul>
+
+              <div class="mock-browser glass-panel">
+                <div class="browser-header">
+                  <span class="browser-dot red"></span>
+                  <span class="browser-dot yellow"></span>
+                  <span class="browser-dot green"></span>
+                  <div class="browser-url">http://booking.ph/seat-selection</div>
+                </div>
+                <div class="browser-body">
+                  <!-- Flight Booking Seating Visual -->
+                  <div class="seat-visual-wrap">
+                    <span class="plane-title"><i class="fa-solid fa-plane"></i> Select Seats (Philippine Air)</span>
+                    <div class="seat-grid-mock">
+                      <div class="seat taken"></div><div class="seat taken"></div><div class="seat taken"></div><div class="seat selected"></div>
+                      <div class="seat"></div><div class="seat taken"></div><div class="seat"></div><div class="seat"></div>
+                      <div class="seat"></div><div class="seat"></div><div class="seat taken"></div><div class="seat selected"></div>
+                    </div>
+                    <div class="seat-legend">
+                      <span><span class="seat-box"></span> Available</span>
+                      <span><span class="seat-box taken"></span> Taken</span>
+                      <span><span class="seat-box selected"></span> Selected</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="growth-block">
+                <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth & Reflections</span>
+                <p class="growth-text">
+                  "This project was a massive leap in structuring complex DOM flows. I learned to pass state between separate views, synchronize visual elements like seat indicators with text logs, and ensure that form layouts remain fully responsive on mobile viewports."
+                </p>
+              </div>
+              
+              <div class="card-footer">
+                <span>Completed: Mid-Semester</span>
+                <span class="card-tag">HTML / CSS / JS Grid Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Final Exam Milestone -->
+        <div class="timeline-block reveal">
+          <div class="timeline-dot dot-final"><i class="fa-solid fa-trophy"></i></div>
+          
+          <div class="timeline-card glass-panel">
+            <div class="t-card-header">
+              <span class="category-badge badge-project">FINAL EXAM MILESTONE</span>
+              <span class="score-badge">98 / 100</span>
+            </div>
+            
+            <div class="t-card-body">
+              <h2 class="text-gradient-purple">Final Exam: Tactical Gamer Analytics Dashboard</h2>
+              <p class="t-desc">
+                For the final ultimate milestone, I engineered a high-fidelity **Valorant Player Analytics Dashboard** demonstrating maximum frontend control. Highlights include:
+              </p>
+              
+              <ul class="t-bullets">
+                <li><i class="fa-solid fa-circle-check text-gradient-purple"></i> <strong>Async Player Stat Fetching:</strong> A simulated API integration loading weapon and rank metrics dynamically.</li>
+                <li><i class="fa-solid fa-circle-check text-gradient-purple"></i> <strong>Dynamic Vector Visuals:</strong> Rendering radar charts and progression lines natively with modern HSL tailwinds.</li>
+                <li><i class="fa-solid fa-circle-check text-gradient-purple"></i> <strong>Custom CSS Theme Nodes:</strong> Hot-swapping between distinct agent visual interfaces (Jett / Reyna / Sage) with zero layout shifts.</li>
+              </ul>
+
+              <div class="mock-browser glass-panel">
+                <div class="browser-header">
+                  <span class="browser-dot red"></span>
+                  <span class="browser-dot yellow"></span>
+                  <span class="browser-dot green"></span>
+                  <div class="browser-url">http://riottracker.humprey.gg/dashboard</div>
+                </div>
+                <div class="browser-body">
+                  <!-- Tactical Dashboard Visual -->
+                  <div class="dash-visual-wrap">
+                    <div class="dash-top">
+                      <span class="dash-user"><i class="fa-solid fa-crosshairs text-gradient-red"></i> Humprey#VAL</span>
+                      <span class="dash-badge">IMMORTAL III</span>
+                    </div>
+                    <div class="dash-metrics-mock">
+                      <div class="metric-card">
+                        <div class="m-title">Win Rate</div>
+                        <div class="m-val text-gradient-cyan">68.4%</div>
+                      </div>
+                      <div class="metric-card">
+                        <div class="m-title">K/D Ratio</div>
+                        <div class="m-val text-gradient-red">1.42</div>
+                      </div>
+                      <div class="metric-card">
+                        <div class="m-title">Headshot %</div>
+                        <div class="m-val text-gradient-purple">28.9%</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="growth-block">
+                <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth & Reflections</span>
+                <p class="growth-text">
+                  "The final exam consolidated everything. By writing modular Javascript, handling complex UI state transformations, and managing pure CSS vector graphs, I realized how clean architecture makes building interactive applications incredibly enjoyable."
+                </p>
+              </div>
+              
+              <div class="card-footer">
+                <span>Completed: End-Semester</span>
+                <span class="card-tag">Advanced DOM / Dynamic Visuals</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTERACTIVE METRICS CHART SECTION -->
+    <section class="section metrics-section">
+      <h2 class="section-title reveal">Skill Progression Calibration</h2>
+      
+      <div class="metrics-grid">
+        <!-- Growth chart and points -->
+        <div class="chart-container glass-panel reveal">
+          <h3>Semester Progression Matrix</h3>
+          <p class="chart-sub">Hover over nodes to explore competency metrics from Day 1 to Finals</p>
+          
+          <div class="svg-wrapper">
+            <!-- Inline SVG Chart -->
+            <svg class="growth-svg" viewBox="0 0 500 200" id="growthSvg">
+              <!-- Grid lines -->
+              <line x1="50" y1="20" x2="50" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              <line x1="175" y1="20" x2="175" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              <line x1="300" y1="20" x2="300" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              <line x1="425" y1="20" x2="425" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+              
+              <line x1="40" y1="170" x2="460" y2="170" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
+              
+              <!-- Draw path coordinates -->
+              <!-- Day1: (50, 150) -> Quiz1: (175, 110) -> Midterm: (300, 50) -> Finals: (425, 30) -->
+              <path d="M 50 150 L 175 110 L 300 50 L 425 30" fill="none" stroke="url(#cyanRedGradient)" stroke-width="3" id="chartPath" />
+              
+              <!-- Hoverable Dots -->
+              <circle cx="50" cy="150" r="6" class="chart-dot" data-node="0" />
+              <circle cx="175" cy="110" r="6" class="chart-dot" data-node="1" />
+              <circle cx="300" cy="50" r="6" class="chart-dot" data-node="2" />
+              <circle cx="425" cy="30" r="6" class="chart-dot" data-node="3" />
+              
+              <!-- Definitions for SVG gradients -->
+              <defs>
+                <linearGradient id="cyanRedGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="var(--accent-purple)" />
+                  <stop offset="50%" stop-color="var(--accent-cyan)" />
+                  <stop offset="100%" stop-color="var(--accent-red)" />
+                </linearGradient>
+              </defs>
+            </svg>
+            
+            <div class="chart-labels">
+              <span>Day 1 Basics</span>
+              <span>Quiz Milestones</span>
+              <span>Midterm Flight App</span>
+              <span>Final Dashboard</span>
+            </div>
+          </div>
+          
+          <!-- Tooltip box revealed on hover -->
+          <div class="chart-tooltip glass-panel" id="chartTooltip">
+            <div class="tooltip-title">Day 1 Competency</div>
+            <div class="tooltip-desc">"Acquired core layout templates, learning how tags arrange components."</div>
+            <div class="tooltip-score">Competency: <strong>50%</strong></div>
+          </div>
+        </div>
+
+        <!-- Grade Simulator and Valorant Rank Calculator -->
+        <div class="simulator-container glass-panel reveal">
+          <h3>Tactical Performance Evaluator</h3>
+          <p class="sim-sub">Slide parameters below to compute Humprey's overall course average and check his developer rank!</p>
+          
+          <div class="sim-controls">
+            <div class="sim-group">
+              <div class="sim-label-row">
+                <span>HTML Structure</span>
+                <span class="sim-val" id="htmlVal">95%</span>
+              </div>
+              <input type="range" min="50" max="100" value="95" class="sim-slider" id="htmlSlider">
+            </div>
+            
+            <div class="sim-group">
+              <div class="sim-label-row">
+                <span>CSS Responsive Styling</span>
+                <span class="sim-val" id="cssVal">90%</span>
+              </div>
+              <input type="range" min="50" max="100" value="90" class="sim-slider" id="cssSlider">
+            </div>
+            
+            <div class="sim-group">
+              <div class="sim-label-row">
+                <span>JS Functionality & Logic</span>
+                <span class="sim-val" id="jsVal">85%</span>
+              </div>
+              <input type="range" min="50" max="100" value="85" class="sim-slider" id="jsSlider">
+            </div>
+            
+            <div class="sim-group">
+              <div class="sim-label-row">
+                <span>Creative UI/UX Design</span>
+                <span class="sim-val" id="uiVal">92%</span>
+              </div>
+              <input type="range" min="50" max="100" value="92" class="sim-slider" id="uiSlider">
+            </div>
+          </div>
+
+          <!-- Dynamic Rank Display Block -->
+          <div class="sim-results glass-panel">
+            <div class="rank-badge-wrap">
+              <div class="rank-hexagon">
+                <i class="fa-solid fa-shield-halved" id="rankIcon"></i>
+              </div>
+              <div>
+                <div class="results-label">Final Evaluation Score</div>
+                <div class="results-avg" id="resultsAvg">90.5%</div>
+              </div>
+            </div>
+            <div class="results-rank-name" id="resultsRankName">IMMORTAL II</div>
+            <p class="results-comment" id="resultsComment">
+              "Outstanding structural agility! Ready to deploy production-grade responsive ecosystems."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>H.COLOMBO<span class="logo-dot"></span></h3>
+        <p class="footer-desc">
+          Engineering creative frontend solutions, blending digital artistry with educational milestones. Exploring the boundaries of CSS and JavaScript.
+        </p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="activities.html">Activities & Quizzes</a></li>
+          <li><a href="exams.html">Milestones & Exams</a></li>
+          <li><a href="index.html#about">Blueprint</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-contact">
+        <h4>Quick Intel</h4>
+        <p><i class="fa-solid fa-envelope"></i> humprey.colombo@gmail.com</p>
+        <p><i class="fa-solid fa-user-clock"></i> 20 Years Old</p>
+        <p><i class="fa-solid fa-crosshairs"></i> Valorant Fanatic</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Humprey Colombo. Crafted with pure HTML, CSS, and JS.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Protocol</a>
+        <a href="#">Security Nodes</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page Specific Script -->
+  <script src="js/exams.js"></script>
+  <!-- Global Script -->
+  <script src="js/main.js"></script>
+</body>
+</html>
