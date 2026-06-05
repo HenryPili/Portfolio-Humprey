@@ -95,18 +95,18 @@ document.addEventListener('DOMContentLoaded', () => {
     
     animateCursor();
 
-    // Shrink cursor on interactive elements hover
-    const interactables = 'a, button, input, textarea, select, .interactive-card, .tab-btn';
+    // Scale cursor on interactive elements hover
+    const interactables = 'a, button, input, textarea, select, .gallery-item, .filter-btn';
     document.querySelectorAll(interactables).forEach(element => {
       element.addEventListener('mouseenter', () => {
         cursor.style.transform = 'translate(-50%, -50%) scale(0.6)';
-        cursor.style.backgroundColor = 'rgba(0, 245, 212, 0.1)';
-        cursor.style.borderColor = 'var(--accent-red)';
+        cursor.style.backgroundColor = 'rgba(245, 200, 66, 0.1)';
+        cursor.style.borderColor = 'var(--leaf-green)';
       });
       element.addEventListener('mouseleave', () => {
         cursor.style.transform = 'translate(-50%, -50%) scale(1)';
         cursor.style.backgroundColor = 'transparent';
-        cursor.style.borderColor = 'var(--accent-cyan)';
+        cursor.style.borderColor = 'var(--daisy-gold)';
       });
     });
   }
@@ -130,5 +130,24 @@ document.addEventListener('DOMContentLoaded', () => {
     revealElements.forEach(element => {
       revealObserver.observe(element);
     });
+  }
+
+  // 6. Floating Daisy Particles Generator
+  const particleContainer = document.getElementById('daisyParticles');
+  if (particleContainer) {
+    const daisyEmojis = ['🌼', '🌸', '🌿', '🍃', '✿', '❀', '🌻', '💮'];
+    const particleCount = 12;
+
+    for (let i = 0; i < particleCount; i++) {
+      const particle = document.createElement('div');
+      particle.classList.add('daisy-particle');
+      particle.textContent = daisyEmojis[Math.floor(Math.random() * daisyEmojis.length)];
+      particle.style.left = `${Math.random() * 100}%`;
+      particle.style.fontSize = `${0.8 + Math.random() * 1.2}rem`;
+      particle.style.animationDuration = `${10 + Math.random() * 15}s`;
+      particle.style.animationDelay = `${Math.random() * 12}s`;
+      particle.style.opacity = '0';
+      particleContainer.appendChild(particle);
+    }
   }
 });

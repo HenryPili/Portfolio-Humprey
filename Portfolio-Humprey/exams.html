@@ -1,44 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Milestones & Exams | Humprey Colombo</title>
-  <meta name="description" content="Explore Humprey Colombo's Midterm and Final Exam achievements, including the Flight Booking System and Valorant Stats Tracker, complete with an interactive growth chart.">
-  
+  <title>Exams | Humphrey Colombo</title>
+  <meta name="description"
+    content="Explore Humphrey Colombo's Midterm and Final Exams, showcasing academic growth with a beautiful daisy blossom theme.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
   <!-- Global Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
   <!-- Page Specific Stylesheet -->
   <link rel="stylesheet" href="css/exams.css">
-  
+
   <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
   <!-- Custom Mouse Cursor Follower -->
   <div class="custom-cursor"></div>
   <div class="custom-cursor-dot"></div>
 
-  <!-- NAVIGATION HEADER -->
+  <!-- FLOATING PILL NAVIGATION -->
   <header id="header">
     <div class="nav-container">
       <a href="index.html" class="logo">
-        H.COLOMBO<span class="logo-dot"></span>
+        <i class="fa-solid fa-sun logo-flower"></i> H. Colombo
       </a>
-      
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
-        <span></span>
-        <span></span>
-        <span></span>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
       </button>
-      
+
       <ul class="nav-links" id="navLinks">
         <li><a href="index.html">Home</a></li>
         <li><a href="activities.html">Activities & Quizzes</a></li>
-        <li><a href="exams.html">Milestones & Exams</a></li>
-        <li><button class="nav-cta" onclick="window.location.href='index.html#contact'">Get In Touch</button></li>
+        <li class="active"><a href="exams.html">Exams</a></li>
       </ul>
+
+      <button class="nav-cta" onclick="window.location.href='index.html#contact'">Get In Touch</button>
     </div>
   </header>
 
@@ -47,12 +56,13 @@
     <section class="exams-hero">
       <div class="glow-sphere sphere-1"></div>
       <div class="glow-sphere sphere-2"></div>
-      
+
       <div class="exams-hero-container reveal">
-        <span class="ex-badge"><i class="fa-solid fa-trophy"></i> MAJOR MILESTONES</span>
-        <h1>Exams & <span class="text-gradient-cyan">Achievements</span></h1>
+        <span class="ex-badge"><i class="fa-solid fa-trophy"></i> PEAK MOMENTS</span>
+        <h1>Major <span class="text-gradient-yellow">Exams</span></h1>
         <p class="ex-desc">
-          Review the peak moments of my semester. Below are deep-dive breakdowns of my Midterm and Final Exam milestones, accompanied by an interactive skills progression matrix and a final performance simulator.
+          The biggest blooms in my academic garden — my midterm and final exams. These represent the
+          culmination of everything I've learned throughout the semester. 🌻
         </p>
       </div>
     </section>
@@ -61,203 +71,185 @@
     <section class="section timeline-section">
       <div class="timeline-container">
         <div class="timeline-line"></div>
-        
-        <!-- Midterm Milestone -->
+
+        <!-- Midterm Written Exam -->
         <div class="timeline-block reveal">
-          <div class="timeline-dot dot-midterm"><i class="fa-solid fa-anchor"></i></div>
-          
+          <div class="timeline-dot dot-midterm"><i class="fa-solid fa-pen"></i></div>
+
           <div class="timeline-card glass-panel">
             <div class="t-card-header">
-              <span class="category-badge badge-quiz">MIDTERM MILESTONE</span>
-              <span class="score-badge">96 / 100</span>
+              <span class="category-badge badge-quiz">MIDTERM WRITTEN EXAM</span>
+              <span class="score-badge">✿ Completed</span>
             </div>
-            
-            <div class="t-card-body">
-              <h2 class="text-gradient-red">Midterm Project: Philippine Flight Booking Site</h2>
-              <p class="t-desc">
-                Engineered a comprehensive, multi-page flight booking experience based on native Philippine airliner branding. The application includes a multi-step user selection workflow:
-              </p>
-              
-              <ul class="t-bullets">
-                <li><i class="fa-solid fa-circle-check text-gradient-cyan"></i> <strong>Interactive Seating Module:</strong> Dynamic grid seating mapping, updating coordinates in real-time as users select/remove spots.</li>
-                <li><i class="fa-solid fa-circle-check text-gradient-cyan"></i> <strong>Passenger Registry forms:</strong> Form state management utilizing DOM fields, storing passenger lists prior to ticketing.</li>
-                <li><i class="fa-solid fa-circle-check text-gradient-cyan"></i> <strong>Interactive Booking Receipt:</strong> Automatic pricing breakdown including base fares, baggage weights, and seat selections.</li>
-              </ul>
 
+            <div class="t-card-body">
+              <h2 class="text-gradient-yellow">Midterm Written Examination</h2>
+              <p style="font-weight: 600; color: var(--leaf-green); margin-top: 5px; font-size: 1.1rem;">Score: 40/50
+              </p>
+              <!-- Actual Exam Screenshot -->
               <div class="mock-browser glass-panel">
                 <div class="browser-header">
                   <span class="browser-dot red"></span>
                   <span class="browser-dot yellow"></span>
                   <span class="browser-dot green"></span>
-                  <div class="browser-url">http://booking.ph/seat-selection</div>
+                  <div class="browser-url">midterm-written-exam.pdf</div>
                 </div>
                 <div class="browser-body">
-                  <!-- Flight Booking Seating Visual -->
-                  <div class="seat-visual-wrap">
-                    <span class="plane-title"><i class="fa-solid fa-plane"></i> Select Seats (Philippine Air)</span>
-                    <div class="seat-grid-mock">
-                      <div class="seat taken"></div><div class="seat taken"></div><div class="seat taken"></div><div class="seat selected"></div>
-                      <div class="seat"></div><div class="seat taken"></div><div class="seat"></div><div class="seat"></div>
-                      <div class="seat"></div><div class="seat"></div><div class="seat taken"></div><div class="seat selected"></div>
-                    </div>
-                    <div class="seat-legend">
-                      <span><span class="seat-box"></span> Available</span>
-                      <span><span class="seat-box taken"></span> Taken</span>
-                      <span><span class="seat-box selected"></span> Selected</span>
-                    </div>
-                  </div>
+                  <img src="assets/Midterm-Written Exam.jfif" alt="Midterm Written Exam Screenshot"
+                    style="width: 100%; border-radius: 8px;">
                 </div>
               </div>
 
-              <div class="growth-block">
-                <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth & Reflections</span>
-                <p class="growth-text">
-                  "This project was a massive leap in structuring complex DOM flows. I learned to pass state between separate views, synchronize visual elements like seat indicators with text logs, and ensure that form layouts remain fully responsive on mobile viewports."
-                </p>
-              </div>
-              
               <div class="card-footer">
                 <span>Completed: Mid-Semester</span>
-                <span class="card-tag">HTML / CSS / JS Grid Systems</span>
+                <span class="card-tag">/ Written</span>
               </div>
             </div>
           </div>
         </div>
-        
-        <!-- Final Exam Milestone -->
+
+        <!-- Midterm Lab Exam -->
         <div class="timeline-block reveal">
-          <div class="timeline-dot dot-final"><i class="fa-solid fa-trophy"></i></div>
-          
+          <div class="timeline-dot dot-midterm"><i class="fa-solid fa-code"></i></div>
+
           <div class="timeline-card glass-panel">
             <div class="t-card-header">
-              <span class="category-badge badge-project">FINAL EXAM MILESTONE</span>
-              <span class="score-badge">98 / 100</span>
+              <span class="category-badge badge-project">MIDTERM LAB EXAM</span>
+              <span class="score-badge">✿ Completed</span>
             </div>
-            
-            <div class="t-card-body">
-              <h2 class="text-gradient-purple">Final Exam: Tactical Gamer Analytics Dashboard</h2>
-              <p class="t-desc">
-                For the final ultimate milestone, I engineered a high-fidelity **Valorant Player Analytics Dashboard** demonstrating maximum frontend control. Highlights include:
-              </p>
-              
-              <ul class="t-bullets">
-                <li><i class="fa-solid fa-circle-check text-gradient-purple"></i> <strong>Async Player Stat Fetching:</strong> A simulated API integration loading weapon and rank metrics dynamically.</li>
-                <li><i class="fa-solid fa-circle-check text-gradient-purple"></i> <strong>Dynamic Vector Visuals:</strong> Rendering radar charts and progression lines natively with modern HSL tailwinds.</li>
-                <li><i class="fa-solid fa-circle-check text-gradient-purple"></i> <strong>Custom CSS Theme Nodes:</strong> Hot-swapping between distinct agent visual interfaces (Jett / Reyna / Sage) with zero layout shifts.</li>
-              </ul>
 
+            <div class="t-card-body">
+              <h2 class="text-gradient-green">Midterm Laboratory Examination</h2>
+              <p style="font-weight: 600; color: var(--leaf-green); margin-top: 5px; font-size: 1.1rem;">Score: 100/100
+              </p>
+              <!-- Actual Exam Screenshot -->
               <div class="mock-browser glass-panel">
                 <div class="browser-header">
                   <span class="browser-dot red"></span>
                   <span class="browser-dot yellow"></span>
                   <span class="browser-dot green"></span>
-                  <div class="browser-url">http://riottracker.humprey.gg/dashboard</div>
+                  <div class="browser-url">midterm-lab-exam/index.html</div>
                 </div>
-                <div class="browser-body">
-                  <!-- Tactical Dashboard Visual -->
-                  <div class="dash-visual-wrap">
-                    <div class="dash-top">
-                      <span class="dash-user"><i class="fa-solid fa-crosshairs text-gradient-red"></i> Humprey#VAL</span>
-                      <span class="dash-badge">IMMORTAL III</span>
-                    </div>
-                    <div class="dash-metrics-mock">
-                      <div class="metric-card">
-                        <div class="m-title">Win Rate</div>
-                        <div class="m-val text-gradient-cyan">68.4%</div>
-                      </div>
-                      <div class="metric-card">
-                        <div class="m-title">K/D Ratio</div>
-                        <div class="m-val text-gradient-red">1.42</div>
-                      </div>
-                      <div class="metric-card">
-                        <div class="m-title">Headshot %</div>
-                        <div class="m-val text-gradient-purple">28.9%</div>
-                      </div>
+                <div class="browser-body" style="padding: 0; position: relative;">
+                  <!-- CAROUSEL WRAPPER -->
+                  <div class="lab-carousel" id="midtermLabCarousel"
+                    style="position: relative; overflow: hidden; width: 100%; aspect-ratio: 16/10; border-radius: 0 0 8px 8px; background: #000;">
+                    <!-- Slides -->
+                    <img class="carousel-slide active" src="assets/Midterm-Lab.jfif" alt="Midterm Lab Start"
+                      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 1; transition: opacity 0.5s ease-in-out;">
+                    <img class="carousel-slide" src="assets/0d559a0b-3101-45c6-9eec-ffb99f7d8ef9.jfif"
+                      alt="Midterm Lab Page 2"
+                      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s ease-in-out;">
+                    <img class="carousel-slide" src="assets/5681036f-7801-411b-91c1-2cdddb08b33a.jfif"
+                      alt="Midterm Lab Page 3"
+                      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s ease-in-out;">
+                    <img class="carousel-slide" src="assets/a3f5841e-cad1-4602-9353-81ff412e4d73.jfif"
+                      alt="Midterm Lab Page 4"
+                      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s ease-in-out;">
+                    <img class="carousel-slide" src="assets/a7ac541c-960b-4845-b720-1e5dc55de7e5.jfif"
+                      alt="Midterm Lab Page 5"
+                      style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.5s ease-in-out;">
+
+                    <!-- Controls -->
+                    <button class="carousel-btn prev"
+                      style="position: absolute; left: 15px; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.8); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.2rem; cursor: pointer; z-index: 10; color: var(--text-primary); transition: all 0.3s;"><i
+                        class="fa-solid fa-chevron-left"></i></button>
+                    <button class="carousel-btn next"
+                      style="position: absolute; right: 15px; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.8); border: none; border-radius: 50%; width: 40px; height: 40px; font-size: 1.2rem; cursor: pointer; z-index: 10; color: var(--text-primary); transition: all 0.3s;"><i
+                        class="fa-solid fa-chevron-right"></i></button>
+
+                    <!-- Dots -->
+                    <div class="carousel-dots"
+                      style="position: absolute; bottom: 15px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 10;">
+                      <span class="dot active"
+                        style="width: 10px; height: 10px; background: rgba(255,255,255,0.9); border-radius: 50%; cursor: pointer;"></span>
+                      <span class="dot"
+                        style="width: 10px; height: 10px; background: rgba(255,255,255,0.4); border-radius: 50%; cursor: pointer;"></span>
+                      <span class="dot"
+                        style="width: 10px; height: 10px; background: rgba(255,255,255,0.4); border-radius: 50%; cursor: pointer;"></span>
+                      <span class="dot"
+                        style="width: 10px; height: 10px; background: rgba(255,255,255,0.4); border-radius: 50%; cursor: pointer;"></span>
+                      <span class="dot"
+                        style="width: 10px; height: 10px; background: rgba(255,255,255,0.4); border-radius: 50%; cursor: pointer;"></span>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="growth-block">
-                <span class="growth-title"><i class="fa-solid fa-seedling"></i> Learner Growth & Reflections</span>
-                <p class="growth-text">
-                  "The final exam consolidated everything. By writing modular Javascript, handling complex UI state transformations, and managing pure CSS vector graphs, I realized how clean architecture makes building interactive applications incredibly enjoyable."
-                </p>
-              </div>
-              
               <div class="card-footer">
-                <span>Completed: End-Semester</span>
-                <span class="card-tag">Advanced DOM / Dynamic Visuals</span>
+                <span>Completed: Mid-Semester</span>
+                <span class="card-tag">HTML / CSS / JS</span>
               </div>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
     <!-- INTERACTIVE METRICS CHART SECTION -->
     <section class="section metrics-section">
-      <h2 class="section-title reveal">Skill Progression Calibration</h2>
-      
+      <h2 class="section-title reveal">My Growth Journey</h2>
+      <p class="section-subtitle reveal">From seedling to full bloom — tracking my progress through the semester 🌱</p>
+
       <div class="metrics-grid">
         <!-- Growth chart and points -->
         <div class="chart-container glass-panel reveal">
-          <h3>Semester Progression Matrix</h3>
-          <p class="chart-sub">Hover over nodes to explore competency metrics from Day 1 to Finals</p>
-          
+          <h3>Semester Growth Chart</h3>
+          <p class="chart-sub">Hover over the flowers to see how my skills grew at each stage</p>
+
           <div class="svg-wrapper">
             <!-- Inline SVG Chart -->
             <svg class="growth-svg" viewBox="0 0 500 200" id="growthSvg">
               <!-- Grid lines -->
-              <line x1="50" y1="20" x2="50" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-              <line x1="175" y1="20" x2="175" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-              <line x1="300" y1="20" x2="300" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-              <line x1="425" y1="20" x2="425" y2="170" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
-              
-              <line x1="40" y1="170" x2="460" y2="170" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" />
-              
-              <!-- Draw path coordinates -->
-              <!-- Day1: (50, 150) -> Quiz1: (175, 110) -> Midterm: (300, 50) -> Finals: (425, 30) -->
-              <path d="M 50 150 L 175 110 L 300 50 L 425 30" fill="none" stroke="url(#cyanRedGradient)" stroke-width="3" id="chartPath" />
-              
+              <line x1="50" y1="20" x2="50" y2="170" stroke="rgba(139,111,71,0.08)" stroke-width="1" />
+              <line x1="175" y1="20" x2="175" y2="170" stroke="rgba(139,111,71,0.08)" stroke-width="1" />
+              <line x1="300" y1="20" x2="300" y2="170" stroke="rgba(139,111,71,0.08)" stroke-width="1" />
+              <line x1="425" y1="20" x2="425" y2="170" stroke="rgba(139,111,71,0.08)" stroke-width="1" />
+
+              <line x1="40" y1="170" x2="460" y2="170" stroke="rgba(139,111,71,0.15)" stroke-width="1.5" />
+
+              <!-- Growth path -->
+              <path d="M 50 150 L 175 110 L 300 50 L 425 30" fill="none" stroke="url(#daisyGradient)" stroke-width="3"
+                id="chartPath" />
+
               <!-- Hoverable Dots -->
               <circle cx="50" cy="150" r="6" class="chart-dot" data-node="0" />
               <circle cx="175" cy="110" r="6" class="chart-dot" data-node="1" />
               <circle cx="300" cy="50" r="6" class="chart-dot" data-node="2" />
               <circle cx="425" cy="30" r="6" class="chart-dot" data-node="3" />
-              
-              <!-- Definitions for SVG gradients -->
+
+              <!-- SVG Gradient -->
               <defs>
-                <linearGradient id="cyanRedGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="var(--accent-purple)" />
-                  <stop offset="50%" stop-color="var(--accent-cyan)" />
-                  <stop offset="100%" stop-color="var(--accent-red)" />
+                <linearGradient id="daisyGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#8bc34a" />
+                  <stop offset="50%" stop-color="#f5c842" />
+                  <stop offset="100%" stop-color="#f4a683" />
                 </linearGradient>
               </defs>
             </svg>
-            
+
             <div class="chart-labels">
-              <span>Day 1 Basics</span>
-              <span>Quiz Milestones</span>
-              <span>Midterm Flight App</span>
-              <span>Final Dashboard</span>
+              <span>🌱 Day 1</span>
+              <span>🌿 Quizzes</span>
+              <span>🌻 Midterm</span>
+              <span>🌼 Portfolio</span>
             </div>
           </div>
-          
-          <!-- Tooltip box revealed on hover -->
+
+          <!-- Tooltip -->
           <div class="chart-tooltip glass-panel" id="chartTooltip">
-            <div class="tooltip-title">Day 1 Competency</div>
-            <div class="tooltip-desc">"Acquired core layout templates, learning how tags arrange components."</div>
-            <div class="tooltip-score">Competency: <strong>50%</strong></div>
+            <div class="tooltip-title">Day 1</div>
+            <div class="tooltip-desc">"Just starting to learn about HTML tags."</div>
+            <div class="tooltip-score">Growth: <strong>50%</strong></div>
           </div>
         </div>
 
-        <!-- Grade Simulator and Valorant Rank Calculator -->
+        <!-- Performance Evaluator -->
         <div class="simulator-container glass-panel reveal">
-          <h3>Tactical Performance Evaluator</h3>
-          <p class="sim-sub">Slide parameters below to compute Humprey's overall course average and check his developer rank!</p>
-          
+          <h3>Skill Bloom Evaluator</h3>
+          <p class="sim-sub">Adjust the sliders to explore how different skills combine into an overall growth score! 🌻
+          </p>
+
           <div class="sim-controls">
             <div class="sim-group">
               <div class="sim-label-row">
@@ -266,46 +258,46 @@
               </div>
               <input type="range" min="50" max="100" value="95" class="sim-slider" id="htmlSlider">
             </div>
-            
+
             <div class="sim-group">
               <div class="sim-label-row">
-                <span>CSS Responsive Styling</span>
+                <span>CSS Styling</span>
                 <span class="sim-val" id="cssVal">90%</span>
               </div>
               <input type="range" min="50" max="100" value="90" class="sim-slider" id="cssSlider">
             </div>
-            
+
             <div class="sim-group">
               <div class="sim-label-row">
-                <span>JS Functionality & Logic</span>
+                <span>JavaScript Logic</span>
                 <span class="sim-val" id="jsVal">85%</span>
               </div>
               <input type="range" min="50" max="100" value="85" class="sim-slider" id="jsSlider">
             </div>
-            
+
             <div class="sim-group">
               <div class="sim-label-row">
-                <span>Creative UI/UX Design</span>
+                <span>Creative Design</span>
                 <span class="sim-val" id="uiVal">92%</span>
               </div>
               <input type="range" min="50" max="100" value="92" class="sim-slider" id="uiSlider">
             </div>
           </div>
 
-          <!-- Dynamic Rank Display Block -->
+          <!-- Dynamic Result -->
           <div class="sim-results glass-panel">
             <div class="rank-badge-wrap">
               <div class="rank-hexagon">
-                <i class="fa-solid fa-shield-halved" id="rankIcon"></i>
+                <i class="fa-solid fa-seedling" id="rankIcon"></i>
               </div>
               <div>
-                <div class="results-label">Final Evaluation Score</div>
+                <div class="results-label">Overall Growth Score</div>
                 <div class="results-avg" id="resultsAvg">90.5%</div>
               </div>
             </div>
-            <div class="results-rank-name" id="resultsRankName">IMMORTAL II</div>
+            <div class="results-rank-name" id="resultsRankName">FULL BLOOM 🌼</div>
             <p class="results-comment" id="resultsComment">
-              "Outstanding structural agility! Ready to deploy production-grade responsive ecosystems."
+              "Your skills are in full bloom! A beautiful garden of web development mastery."
             </p>
           </div>
         </div>
@@ -313,47 +305,32 @@
     </section>
   </main>
 
+  <!-- IMAGE VIEWER MODAL -->
+  <div class="quiz-modal" id="quizModal" role="dialog" aria-modal="true">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content glass-panel" id="modalContent">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal"><i
+          class="fa-solid fa-xmark"></i></button>
+      <div id="modalInner"></div>
+    </div>
+  </div>
+
   <!-- FOOTER -->
   <footer>
-    <div class="footer-container">
-      <div class="footer-brand">
-        <h3>H.COLOMBO<span class="logo-dot"></span></h3>
-        <p class="footer-desc">
-          Engineering creative frontend solutions, blending digital artistry with educational milestones. Exploring the boundaries of CSS and JavaScript.
-        </p>
-        <div class="footer-socials">
-          <a href="#" class="social-icon" aria-label="Github"><i class="fa-brands fa-github"></i></a>
-          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="#" class="social-icon" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
-          <a href="#" class="social-icon" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
-        </div>
-      </div>
-      
-      <div class="footer-links">
-        <h4>Navigation</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="activities.html">Activities & Quizzes</a></li>
-          <li><a href="exams.html">Milestones & Exams</a></li>
-          <li><a href="index.html#about">Blueprint</a></li>
-        </ul>
-      </div>
-      
-      <div class="footer-contact">
-        <h4>Quick Intel</h4>
-        <p><i class="fa-solid fa-envelope"></i> humprey.colombo@gmail.com</p>
-        <p><i class="fa-solid fa-user-clock"></i> 20 Years Old</p>
-        <p><i class="fa-solid fa-crosshairs"></i> Valorant Fanatic</p>
-      </div>
+    <div class="footer-brand">
+      <i class="fa-solid fa-sun"></i> H. Colombo
     </div>
-    
-    <div class="footer-bottom">
-      <p>&copy; 2026 Humprey Colombo. Crafted with pure HTML, CSS, and JS.</p>
-      <div class="footer-bottom-links">
-        <a href="#">Privacy Protocol</a>
-        <a href="#">Security Nodes</a>
-      </div>
+    <p class="footer-text">
+      Growing into a skilled IT specialist.
+    </p>
+    <div class="socials">
+      <a href="#" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
     </div>
+    <p style="margin-top: 2rem; font-size: 0.85rem; color: #a1a59b;">&copy; 2026 Humphrey Colombo. Designed with
+      purpose.</p>
   </footer>
 
   <!-- Page Specific Script -->
@@ -361,4 +338,5 @@
   <!-- Global Script -->
   <script src="js/main.js"></script>
 </body>
+
 </html>

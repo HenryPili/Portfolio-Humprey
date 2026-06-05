@@ -1,291 +1,316 @@
-/* --- EXAMS SPECIFIC STYLES --- */
+/* ====================================================
+   MILESTONES & EXAMS PAGE — DAISY BLOSSOM THEME
+   ==================================================== */
 
-/* Exams Hero */
+/* ==================== EXAMS HERO ==================== */
 .exams-hero {
-  padding: 6rem 2rem 4rem 2rem;
-  text-align: center;
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   position: relative;
+  padding-top: calc(var(--nav-height) + 3rem);
+  padding-bottom: 2rem;
   overflow: hidden;
-  background: linear-gradient(180deg, #0b0e14 0%, #080a0e 100%);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.02);
+  text-align: center;
+}
+
+.exams-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background:
+    radial-gradient(ellipse at 40% 30%, rgba(245, 200, 66, 0.1) 0%, transparent 60%),
+    radial-gradient(ellipse at 60% 70%, rgba(198, 122, 92, 0.08) 0%, transparent 50%);
+  z-index: 0;
 }
 
 .exams-hero-container {
-  max-width: 800px;
-  margin: 0 auto;
   position: relative;
-  z-index: 2;
+  z-index: 1;
+  max-width: 700px;
+  padding: 0 2rem;
 }
 
 .ex-badge {
-  font-family: var(--font-display);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  color: var(--accent-cyan);
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  margin-bottom: 1rem;
-  text-transform: uppercase;
-}
-
-.exams-hero h1 {
-  font-size: 3.5rem;
-  font-weight: 800;
+  padding: 0.5rem 1.2rem;
+  background: rgba(245, 200, 66, 0.12);
+  border: 1px solid rgba(245, 200, 66, 0.25);
+  border-radius: var(--border-radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--daisy-gold);
+  letter-spacing: 1.5px;
   margin-bottom: 1.5rem;
 }
 
-.ex-desc {
-  font-size: 1.1rem;
-  color: var(--text-secondary);
-  line-height: 1.7;
+.exams-hero h1 {
+  font-family: var(--font-heading);
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
 }
 
-/* --- CHRONOLOGICAL TIMELINE --- */
+.ex-desc {
+  color: var(--text-muted);
+  font-size: 1.02rem;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ==================== TIMELINE ==================== */
 .timeline-section {
-  padding: 4rem 2rem;
+  padding-top: 2rem;
 }
 
 .timeline-container {
+  position: relative;
   max-width: 900px;
   margin: 0 auto;
-  position: relative;
 }
 
 .timeline-line {
   position: absolute;
+  left: 40px;
   top: 0;
-  left: 30px;
-  width: 2px;
-  height: 100%;
-  background: linear-gradient(180deg, var(--accent-red) 0%, var(--accent-purple) 50%, var(--accent-cyan) 100%);
-  z-index: 1;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--daisy-yellow), var(--leaf-green), var(--terracotta));
+  border-radius: 10px;
 }
 
 .timeline-block {
   position: relative;
-  margin-bottom: 5rem;
-  padding-left: 80px;
+  padding-left: 100px;
+  margin-bottom: 4rem;
 }
 
 .timeline-dot {
   position: absolute;
-  left: 16px;
-  top: 0;
-  width: 30px;
-  height: 30px;
+  left: 24px;
+  top: 30px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  background: var(--bg-dark);
-  border: 3px solid var(--accent-red);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
+  color: white;
   z-index: 2;
-  box-shadow: var(--glow-red);
+  box-shadow: 0 0 0 6px var(--bg-primary);
 }
 
 .dot-midterm {
-  border-color: var(--accent-cyan);
-  box-shadow: var(--glow-cyan);
+  background: var(--gradient-daisy);
+  color: var(--text-primary);
 }
 
 .dot-final {
-  border-color: var(--accent-purple);
-  box-shadow: var(--glow-purple);
+  background: var(--gradient-leaf);
 }
 
 .timeline-card {
-  padding: 2.5rem;
+  padding: 2rem;
 }
 
 .t-card-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-  padding-bottom: 1.25rem;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.t-card-body h2 {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+  line-height: 1.3;
 }
 
 .t-desc {
-  font-size: 1.05rem;
   color: var(--text-secondary);
   line-height: 1.7;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.2rem;
 }
 
 .t-bullets {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .t-bullets li {
-  font-size: 0.95rem;
   display: flex;
-  align-items: start;
-  gap: 0.75rem;
-  line-height: 1.5;
+  gap: 0.7rem;
+  align-items: flex-start;
+  margin-bottom: 0.8rem;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
 }
 
-.t-bullets i {
-  margin-top: 0.25rem;
+.t-bullets li i {
+  margin-top: 0.3rem;
+  flex-shrink: 0;
 }
 
-/* --- MOCK BROWSER COMPONENT --- */
+/* Mock Browser */
 .mock-browser {
-  border-radius: 8px;
+  margin: 1.5rem 0;
   overflow: hidden;
-  margin-bottom: 2rem;
-  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 197, 169, 0.3);
 }
 
 .browser-header {
-  background: rgba(11, 14, 20, 0.8);
-  padding: 0.75rem 1rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 0.8rem 1rem;
+  background: rgba(247, 240, 230, 0.6);
+  border-bottom: 1px solid rgba(212, 197, 169, 0.2);
 }
 
 .browser-dot {
-  width: 8px;
-  height: 8px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
 }
 
-.browser-dot.red { background-color: #ef4444; }
-.browser-dot.yellow { background-color: #f59e0b; }
-.browser-dot.green { background-color: #10b981; }
+.browser-dot.red { background: #f87171; }
+.browser-dot.yellow { background: var(--daisy-yellow); }
+.browser-dot.green { background: var(--leaf-light); }
 
 .browser-url {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  border-radius: 4px;
-  padding: 0.2rem 1rem;
-  font-family: var(--font-body);
+  margin-left: 0.8rem;
   font-size: 0.75rem;
-  color: var(--text-muted);
-  flex-grow: 1;
-  max-width: 300px;
-  margin-left: 1rem;
+  color: var(--text-light);
+  font-family: monospace;
+  background: rgba(253, 250, 245, 0.6);
+  padding: 0.25rem 0.8rem;
+  border-radius: var(--border-radius-pill);
+  flex: 1;
 }
 
 .browser-body {
   padding: 1.5rem;
-  background: rgba(6, 8, 12, 0.4);
+  background: rgba(253, 250, 245, 0.4);
 }
 
-/* Plane Seating Mockup inside Midterm Browser */
+/* Seat grid mock */
 .seat-visual-wrap {
   text-align: center;
 }
 
 .plane-title {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 700;
+  font-size: 0.88rem;
+  font-weight: 600;
   color: var(--text-secondary);
-  letter-spacing: 0.5px;
   margin-bottom: 1rem;
+  display: block;
 }
 
 .seat-grid-mock {
   display: grid;
-  grid-template-columns: repeat(4, 30px);
-  gap: 10px;
+  grid-template-columns: repeat(4, 36px);
+  gap: 6px;
   justify-content: center;
   margin-bottom: 1rem;
 }
 
 .seat {
-  height: 30px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--border-glass);
-  border-radius: 4px;
+  width: 36px;
+  height: 36px;
+  border-radius: 6px;
+  background: rgba(168, 213, 186, 0.2);
+  border: 1.5px solid rgba(90, 143, 78, 0.25);
+  cursor: pointer;
   transition: var(--transition-smooth);
 }
 
 .seat:hover {
-  border-color: var(--accent-cyan);
-  background: rgba(0, 245, 212, 0.05);
+  background: rgba(245, 200, 66, 0.15);
+  border-color: var(--daisy-yellow);
 }
 
 .seat.taken {
-  background: rgba(255, 255, 255, 0.02);
-  border-color: rgba(255, 255, 255, 0.02);
+  background: rgba(212, 197, 169, 0.3);
+  border-color: rgba(212, 197, 169, 0.4);
+  cursor: not-allowed;
 }
 
 .seat.selected {
-  background: var(--accent-cyan);
-  border-color: var(--accent-cyan);
-  box-shadow: var(--glow-cyan);
+  background: rgba(245, 200, 66, 0.3);
+  border-color: var(--daisy-yellow);
+  box-shadow: 0 0 8px rgba(245, 200, 66, 0.3);
 }
 
 .seat-legend {
   display: flex;
-  gap: 1.5rem;
   justify-content: center;
+  gap: 1.5rem;
   font-size: 0.75rem;
   color: var(--text-muted);
 }
 
 .seat-box {
-  width: 12px;
-  height: 12px;
   display: inline-block;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--border-glass);
-  border-radius: 2px;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
   vertical-align: middle;
-  margin-right: 0.25rem;
+  margin-right: 4px;
+  background: rgba(168, 213, 186, 0.2);
+  border: 1.5px solid rgba(90, 143, 78, 0.25);
 }
 
 .seat-box.taken {
-  background: rgba(255, 255, 255, 0.02);
-  border-color: rgba(255, 255, 255, 0.02);
+  background: rgba(212, 197, 169, 0.3);
+  border-color: rgba(212, 197, 169, 0.4);
 }
 
 .seat-box.selected {
-  background: var(--accent-cyan);
-  border-color: var(--accent-cyan);
+  background: rgba(245, 200, 66, 0.3);
+  border-color: var(--daisy-yellow);
 }
 
-/* Valorant Dashboard Mockup inside Finals Browser */
+/* Dashboard mock */
 .dash-visual-wrap {
-  font-family: var(--font-display);
+  text-align: center;
 }
 
 .dash-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
-  padding-bottom: 0.75rem;
   margin-bottom: 1rem;
 }
 
 .dash-user {
-  font-size: 0.95rem;
-  font-weight: 700;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .dash-badge {
-  font-size: 0.75rem;
-  background: rgba(123, 44, 183, 0.15);
-  border: 1px solid var(--accent-purple);
+  padding: 0.25rem 0.8rem;
+  background: var(--gradient-daisy);
   color: var(--text-primary);
-  padding: 0.2rem 0.5rem;
-  border-radius: 3px;
-  font-weight: 600;
-  letter-spacing: 0.5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-radius: var(--border-radius-pill);
 }
 
 .dash-metrics-mock {
@@ -295,112 +320,105 @@
 }
 
 .metric-card {
-  background: rgba(255, 255, 255, 0.01);
-  border: 1px solid var(--border-glass);
-  padding: 0.75rem;
-  border-radius: 4px;
+  padding: 1.2rem;
+  border-radius: var(--border-radius-sm);
+  background: rgba(245, 200, 66, 0.06);
+  border: 1px solid rgba(212, 197, 169, 0.2);
   text-align: center;
 }
 
 .m-title {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 600;
   color: var(--text-muted);
   text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin-bottom: 0.25rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.4rem;
 }
 
 .m-val {
-  font-size: 1.2rem;
-  font-weight: 800;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
 }
 
-/* --- DYNAMIC METRICS GRID (CHART & SIMULATOR) --- */
+/* ==================== METRICS / CHART SECTION ==================== */
+.metrics-section {
+  padding-top: 2rem;
+}
+
 .metrics-grid {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 3rem;
-  align-items: stretch;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
 }
 
-.chart-container, .simulator-container {
+.chart-container,
+.simulator-container {
   padding: 2.5rem;
-  position: relative;
-  display: flex;
-  flex-direction: column;
 }
 
-.chart-container h3, .simulator-container h3 {
-  font-size: 1.5rem;
+.chart-container h3,
+.simulator-container h3 {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--text-primary);
   margin-bottom: 0.5rem;
 }
 
-.chart-sub, .sim-sub {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  margin-bottom: 2rem;
+.chart-sub,
+.sim-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
 }
 
-/* SVG Line Graph styling */
+/* SVG Chart */
 .svg-wrapper {
   position: relative;
-  width: 100%;
-  flex-grow: 1;
 }
 
 .growth-svg {
   width: 100%;
-  height: 200px;
-  overflow: visible;
+  height: auto;
 }
 
 .chart-dot {
-  fill: var(--bg-dark);
-  stroke: var(--accent-cyan);
-  stroke-width: 2.5px;
+  fill: var(--bg-primary);
+  stroke: var(--daisy-yellow);
+  stroke-width: 2;
   cursor: pointer;
-  transition: r 0.2s, stroke 0.2s, stroke-width 0.2s;
+  transition: all 0.3s ease;
 }
 
 .chart-dot:hover,
 .chart-dot.active {
-  r: 9px;
-  stroke: var(--accent-red);
-  stroke-width: 3.5px;
+  fill: var(--daisy-yellow);
+  r: 8;
+  filter: drop-shadow(0 0 6px rgba(245, 200, 66, 0.5));
 }
 
 .chart-labels {
   display: flex;
   justify-content: space-between;
-  font-family: var(--font-display);
-  font-size: 0.75rem;
+  margin-top: 0.8rem;
+  font-size: 0.72rem;
   color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin-top: 1rem;
-}
-
-.chart-labels span {
-  width: 25%;
   text-align: center;
 }
 
-.chart-labels span:first-child { text-align: left; }
-.chart-labels span:last-child { text-align: right; }
-
-/* SVG Tooltip Box */
 .chart-tooltip {
   position: absolute;
-  top: 40%;
-  left: 5%;
-  width: 260px;
-  padding: 1.25rem;
+  padding: 1rem;
+  max-width: 280px;
   pointer-events: none;
   opacity: 0;
-  z-index: 10;
-  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+  transform: translateY(5px);
   transition: opacity 0.3s ease, transform 0.3s ease;
-  transform: translateY(10px);
+  z-index: 10;
 }
 
 .chart-tooltip.active {
@@ -409,195 +427,179 @@
 }
 
 .tooltip-title {
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-size: 0.95rem;
-  font-weight: 700;
   color: var(--text-primary);
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.4rem;
 }
 
 .tooltip-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
   font-style: italic;
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.4rem;
   line-height: 1.4;
 }
 
 .tooltip-score {
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  color: var(--accent-cyan);
+  font-size: 0.82rem;
+  color: var(--daisy-gold);
 }
 
-/* --- GRADE SIMULATOR RANGE INPUTS --- */
+/* ==================== PERFORMANCE SIMULATOR ==================== */
 .sim-controls {
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 .sim-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
+  margin-bottom: 1.3rem;
 }
 
 .sim-label-row {
   display: flex;
   justify-content: space-between;
-  font-family: var(--font-display);
-  font-size: 0.95rem;
-  font-weight: 500;
+  font-size: 0.88rem;
   color: var(--text-secondary);
+  margin-bottom: 0.5rem;
 }
 
 .sim-val {
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--daisy-gold);
 }
 
-/* Range input styling overrides */
+/* Custom Range Slider */
 .sim-slider {
-  -webkit-appearance: none;
   width: 100%;
   height: 6px;
-  border-radius: 5px;
-  background: rgba(255, 255, 255, 0.05);
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(212, 197, 169, 0.25);
+  border-radius: 10px;
   outline: none;
-  transition: background 0.3s;
+  cursor: pointer;
 }
 
 .sim-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
-  appearance: none;
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  background: var(--accent-cyan);
-  box-shadow: var(--glow-cyan);
+  background: var(--gradient-daisy);
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(245, 200, 66, 0.4);
   cursor: pointer;
-  transition: transform 0.2s;
+  transition: var(--transition-smooth);
 }
 
 .sim-slider::-webkit-slider-thumb:hover {
-  transform: scale(1.2);
+  transform: scale(1.15);
+  box-shadow: 0 3px 12px rgba(245, 200, 66, 0.5);
 }
 
 .sim-slider::-moz-range-thumb {
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  background: var(--accent-cyan);
-  box-shadow: var(--glow-cyan);
+  background: var(--gradient-daisy);
+  border: 3px solid white;
+  box-shadow: 0 2px 8px rgba(245, 200, 66, 0.4);
   cursor: pointer;
-  transition: transform 0.2s;
-  border: none;
 }
 
-/* Results panel inside Simulator */
+/* Results Display */
 .sim-results {
   padding: 1.5rem;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.01);
-  border: 1px solid rgba(255, 255, 255, 0.03);
+  text-align: center;
+  border: 1px solid rgba(245, 200, 66, 0.2);
 }
 
 .rank-badge-wrap {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  justify-content: center;
+  gap: 1.2rem;
   margin-bottom: 1rem;
 }
 
 .rank-hexagon {
-  width: 50px;
-  height: 50px;
-  border-radius: 8px;
-  background: rgba(123, 44, 183, 0.15);
-  border: 1px solid var(--accent-purple);
-  box-shadow: var(--glow-purple);
+  width: 56px;
+  height: 56px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
-  color: var(--text-primary);
-  transition: var(--transition-bounce);
+  border-radius: 50%;
+  border: 3px solid var(--daisy-yellow);
+  background: rgba(245, 200, 66, 0.08);
+  font-size: 1.4rem;
+  transition: var(--transition-smooth);
 }
 
 .results-label {
-  font-size: 0.75rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .results-avg {
-  font-size: 1.6rem;
-  font-weight: 800;
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .results-rank-name {
-  font-family: var(--font-display);
-  font-size: 1.2rem;
-  font-weight: 800;
-  color: var(--accent-red);
-  letter-spacing: 1px;
-  margin-bottom: 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 0.8rem;
+  color: var(--daisy-gold);
 }
 
 .results-comment {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  line-height: 1.5;
+  font-size: 0.88rem;
+  color: var(--text-muted);
   font-style: italic;
+  line-height: 1.6;
 }
 
-/* --- RESPONSIVE MEDIA QUERIES --- */
-@media (max-width: 1024px) {
-  .metrics-grid {
-    grid-template-columns: 1fr;
-    gap: 3rem;
-  }
-  .chart-container {
-    height: 350px;
-  }
-}
-
+/* ==================== RESPONSIVE ==================== */
 @media (max-width: 768px) {
   .exams-hero h1 {
-    font-size: 2.75rem;
+    font-size: 2.2rem;
   }
+
   .timeline-line {
     left: 20px;
   }
+
   .timeline-block {
-    padding-left: 50px;
+    padding-left: 60px;
   }
+
   .timeline-dot {
-    left: 6px;
+    left: 5px;
+    width: 32px;
+    height: 32px;
   }
-  .timeline-card {
-    padding: 1.5rem;
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
   }
-  .t-card-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.75rem;
-  }
-  .score-badge {
-    position: static;
-  }
-  .seat-grid-mock {
-    grid-template-columns: repeat(4, 24px);
-    gap: 6px;
-  }
-  .seat {
-    height: 24px;
-  }
+
   .dash-metrics-mock {
     grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .seat-grid-mock {
+    grid-template-columns: repeat(4, 30px);
+  }
+
+  .seat {
+    width: 30px;
+    height: 30px;
   }
 }

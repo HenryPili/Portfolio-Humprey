@@ -1,955 +1,275 @@
-/* --- HOME SPECIFIC STYLES --- */
+/* ====================================================
+   HOME PAGE — BENTO BOX & PARALLAX HERO
+   ==================================================== */
 
-/* Glow Spheres */
-.glow-sphere {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(100px);
-  z-index: 1;
-  pointer-events: none;
-  opacity: 0.15;
-}
-
-.sphere-1 {
-  top: 10%;
-  left: 5%;
-  width: 300px;
-  height: 300px;
-  background: var(--accent-red);
-}
-
-.sphere-2 {
-  bottom: 20%;
-  right: 5%;
-  width: 400px;
-  height: 400px;
-  background: var(--accent-cyan);
-}
-
-/* --- HERO SECTION --- */
+/* ==================== HERO SECTION ==================== */
 .hero-section {
-  min-height: calc(100vh - 80px);
+  position: relative;
+  min-height: 100vh;
   display: flex;
   align-items: center;
-  position: relative;
-  padding: 4rem 2rem;
+  justify-content: center;
   overflow: hidden;
+  padding: 100px 20px 40px;
 }
 
-.hero-container {
-  max-width: 1200px;
-  margin: 0 auto;
+/* Dynamic Background Image */
+.hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 4rem;
-  align-items: center;
+  height: 100%;
+  background-image: url('../assets/Daisy-Flowers-Desktop-Background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: 0;
+  filter: brightness(0.85);
+  transform: scale(1.05);
+  animation: bg-zoom 20s infinite alternate linear;
+}
+
+@keyframes bg-zoom {
+  0% { transform: scale(1.05); }
+  100% { transform: scale(1.15); }
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(244,245,240,0.1) 0%, rgba(244,245,240,1) 100%);
+  z-index: 1;
+}
+
+/* Glassmorphism Hero Content */
+.hero-content {
   position: relative;
   z-index: 2;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  padding: 60px 40px;
+  border-radius: var(--border-radius-xl);
+  max-width: 800px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
 }
 
 .hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: rgba(255, 70, 85, 0.1);
-  border: 1px solid rgba(255, 70, 85, 0.25);
-  color: var(--accent-red);
-  padding: 0.5rem 1rem;
-  border-radius: 50px;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  margin-bottom: 1.5rem;
-}
-
-.badge-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--accent-red);
-  box-shadow: var(--glow-red);
   display: inline-block;
+  padding: 6px 16px;
+  background: rgba(255, 200, 44, 0.2);
+  color: var(--daisy-gold);
+  border-radius: 100px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
 }
 
 .hero-title {
-  font-size: 4rem;
-  font-weight: 800;
+  font-family: var(--font-heading);
+  font-size: 4.5rem;
+  color: var(--text-dark);
   line-height: 1.1;
-  margin-bottom: 1.5rem;
-  letter-spacing: -0.5px;
+  margin-bottom: 20px;
+}
+
+.hero-title span {
+  color: var(--leaf-green);
+  font-style: italic;
 }
 
 .hero-subtitle {
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  margin-bottom: 2rem;
-}
-
-.typing-text {
-  color: var(--accent-cyan);
-  font-weight: 600;
-  text-shadow: 0 0 10px rgba(0, 245, 212, 0.2);
-}
-
-.cursor-blink {
-  animation: blink 0.8s infinite;
-  color: var(--accent-cyan);
-}
-
-.hero-desc {
-  font-size: 1.1rem;
-  color: var(--text-secondary);
-  margin-bottom: 3rem;
-  max-width: 600px;
-  line-height: 1.7;
-}
-
-.hero-actions {
-  display: flex;
-  gap: 1.5rem;
-}
-
-/* --- BUTTONS --- */
-.btn {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 1px;
-  padding: 1rem 2rem;
-  border-radius: 4px;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  transition: var(--transition-smooth);
-}
-
-.btn-primary {
-  background: var(--accent-red);
-  color: white;
-  border: 1px solid var(--accent-red);
-  box-shadow: var(--glow-red);
-  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
-}
-
-.btn-primary:hover {
-  background: transparent;
-  color: var(--accent-red);
-  box-shadow: none;
-}
-
-.btn-secondary {
-  background: transparent;
-  color: var(--text-primary);
-  border: 1px solid var(--border-glass);
-  clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
-}
-
-.btn-secondary:hover {
-  border-color: var(--accent-cyan);
-  color: var(--accent-cyan);
-}
-
-/* --- HERO VISUAL / AVATAR SHIELD --- */
-.hero-visual {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-}
-
-.avatar-wrapper {
-  position: relative;
-  width: 340px;
-  height: 340px;
-  border-radius: 50% 50% 0 0;
-  padding: 8px;
-  display: flex;
-  justify-content: center;
-  align-items: flex-end;
-  background: linear-gradient(180deg, rgba(20, 26, 38, 0.4) 0%, rgba(20, 26, 38, 0.95) 100%);
-  border: 1px solid var(--border-glass);
-}
-
-.avatar-bg-glow {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 280px;
-  height: 280px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 70, 85, 0.2) 0%, transparent 70%);
-  filter: blur(10px);
-  z-index: 1;
-}
-
-.avatar-img {
-  width: 95%;
-  height: 95%;
-  object-fit: cover;
-  border-radius: 50% 50% 0 0;
-  position: relative;
-  z-index: 3;
-  mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-  -webkit-mask-image: linear-gradient(to bottom, black 85%, transparent 100%);
-  transition: transform 0.5s ease;
-}
-
-.avatar-wrapper:hover .avatar-img {
-  transform: translateY(-8px) scale(1.02);
-}
-
-.avatar-radar {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  top: 0;
-  left: 0;
-  border: 1px dashed rgba(0, 245, 212, 0.15);
-  border-radius: 50%;
-  animation: spin 30s linear infinite;
-  pointer-events: none;
-}
-
-/* Cyber Brackets around Avatar */
-.cyber-bracket {
-  position: absolute;
-  width: 25px;
-  height: 25px;
-  border-color: var(--accent-cyan);
-  border-style: solid;
-  z-index: 4;
-  pointer-events: none;
-}
-
-.bracket-top-left {
-  top: -10px;
-  left: -10px;
-  border-width: 3px 0 0 3px;
-}
-
-.bracket-top-right {
-  top: -10px;
-  right: -10px;
-  border-width: 3px 3px 0 0;
-}
-
-.bracket-bottom-left {
-  bottom: -10px;
-  left: -10px;
-  border-width: 0 0 3px 3px;
-}
-
-.bracket-bottom-right {
-  bottom: -10px;
-  right: -10px;
-  border-width: 0 3px 3px 0;
-}
-
-/* Floating Stats overlay */
-.floating-stat {
-  position: absolute;
-  padding: 0.75rem 1.25rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  font-family: var(--font-display);
-  border-radius: 8px;
-  z-index: 5;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-  animation: float 4s ease-in-out infinite;
-}
-
-.stat-1 {
-  top: 15%;
-  right: -25px;
-}
-
-.stat-2 {
-  bottom: 15%;
-  left: -25px;
-  animation-delay: 2s;
-}
-
-.stat-icon {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.03);
-  border: 1px solid var(--border-glass);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.1rem;
-}
-
-.stat-label {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.stat-val {
-  font-size: 0.95rem;
-  font-weight: 700;
-}
-
-/* --- ABOUT SECTION --- */
-.about-container {
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 3rem;
-  align-items: stretch;
-}
-
-.about-text, .about-stats {
-  padding: 2.5rem;
-}
-
-.about-text h3, .about-stats h3 {
-  font-size: 1.75rem;
-  margin-bottom: 1.5rem;
-  border-left: 3px solid var(--accent-red);
-  padding-left: 0.75rem;
-}
-
-.about-text p {
-  color: var(--text-secondary);
-  font-size: 1.05rem;
-  line-height: 1.8;
-  margin-bottom: 1.5rem;
-}
-
-.about-highlights {
-  display: flex;
-  gap: 2.5rem;
-  margin-top: 3rem;
-  border-top: 1px solid rgba(255,255,255,0.05);
-  padding-top: 2rem;
-}
-
-.highlight-item {
-  display: flex;
-  flex-direction: column;
-}
-
-.hl-num {
-  font-family: var(--font-display);
-  font-size: 2.5rem;
-  font-weight: 800;
-  line-height: 1;
-}
-
-.hl-text {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-top: 0.5rem;
-}
-
-.specialty-card {
-  background: rgba(255,255,255,0.01);
-  border: 1px solid rgba(255,255,255,0.03);
-  padding: 1.5rem;
-  border-radius: 8px;
-  margin-bottom: 1.25rem;
-  transition: var(--transition-smooth);
-}
-
-.specialty-card:hover {
-  background: rgba(255,255,255,0.03);
-  border-color: rgba(255, 255, 255, 0.08);
-  transform: translateX(5px);
-}
-
-.spec-header {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 0.5rem;
-}
-
-.spec-icon {
-  font-size: 1.2rem;
-}
-
-.specialty-card h4 {
-  font-size: 1.15rem;
-}
-
-.specialty-card p {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-}
-
-/* --- HOBBIES SECTION --- */
-.hobbies-container {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 3rem;
-  align-items: start;
-}
-
-.valorant-console, .anime-console {
-  padding: 2.5rem;
-}
-
-.v-console-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-  padding-bottom: 1.25rem;
-  margin-bottom: 2rem;
-}
-
-.v-brand {
-  font-family: var(--font-display);
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  color: var(--accent-red);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.v-tabs {
-  display: flex;
-  gap: 0.75rem;
-}
-
-.v-tab {
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 1px;
-  padding: 0.4rem 1rem;
-  background: transparent;
-  border: 1px solid var(--border-glass);
-  color: var(--text-secondary);
-  border-radius: 3px;
-  cursor: pointer;
-  transition: var(--transition-smooth);
-}
-
-.v-tab.active {
-  background: var(--accent-red);
-  border-color: var(--accent-red);
-  color: white;
-  box-shadow: var(--glow-red);
-}
-
-.v-agent-content {
-  display: none;
-  grid-template-columns: 1fr 0.8fr;
-  gap: 2rem;
-  align-items: center;
-}
-
-.v-agent-content.active {
-  display: grid;
-  animation: fadeIn 0.4s ease;
-}
-
-.v-agent-role {
-  font-family: var(--font-display);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  color: var(--text-muted);
-  display: block;
-  margin-bottom: 0.5rem;
-}
-
-.v-agent-name {
-  font-size: 2rem;
-  font-weight: 800;
-  letter-spacing: -0.5px;
-  margin-bottom: 1rem;
-}
-
-.v-agent-quote {
-  font-style: italic;
-  color: var(--text-secondary);
-  border-left: 2px solid var(--accent-cyan);
-  padding-left: 0.75rem;
-  margin-bottom: 2rem;
-  font-size: 0.95rem;
-}
-
-#agent-reyna .v-agent-quote {
-  border-left-color: var(--accent-red);
-}
-
-.v-agent-stats {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.v-stat-row {
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-}
-
-.v-stat-bar {
-  height: 6px;
-  background: rgba(255, 255, 255, 0.05);
-  border-radius: 5px;
-  overflow: hidden;
-}
-
-.v-bar-fill {
-  height: 100%;
-  background: var(--accent-cyan);
-  box-shadow: var(--glow-cyan);
-  border-radius: 5px;
-  transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.v-bar-fill.fill-red {
-  background: var(--accent-red);
-  box-shadow: var(--glow-red);
-}
-
-.v-agent-graphic {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.v-ring {
-  position: absolute;
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
-  border: 1px dashed rgba(255,255,255,0.08);
-  animation: spin 20s linear infinite;
-  z-index: 1;
-}
-
-.ring-cyan {
-  border-color: rgba(0, 245, 212, 0.25);
-}
-
-.ring-red {
-  border-color: rgba(255, 70, 85, 0.25);
-  animation-direction: reverse;
-}
-
-.v-graphic-img {
-  width: 130px;
-  height: 130px;
-  object-fit: cover;
-  border-radius: 50%;
-  position: relative;
-  z-index: 2;
-  border: 2px solid var(--border-glass);
-}
-
-/* Anime Console styling */
-.anime-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
-  padding-bottom: 1.25rem;
-  margin-bottom: 2rem;
-}
-
-.anime-brand {
-  font-family: var(--font-display);
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  color: var(--accent-purple);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.anime-nav {
-  display: flex;
-  gap: 0.5rem;
-}
-
-.anime-arrow {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 1px solid var(--border-glass);
-  background: transparent;
-  color: var(--text-primary);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: var(--transition-smooth);
-}
-
-.anime-arrow:hover {
-  background: var(--accent-purple);
-  border-color: var(--accent-purple);
-  box-shadow: var(--glow-purple);
-}
-
-.anime-slides-container {
-  overflow: hidden;
-  position: relative;
-  height: 330px;
-}
-
-.anime-slider {
-  display: flex;
-  width: 200%; /* supports 2 slides */
-  height: 100%;
-  transition: transform 0.5s ease;
-}
-
-.anime-slide {
-  width: 50%;
-  height: 100%;
-  display: none;
-}
-
-.anime-slide.active {
-  display: block;
-  animation: fadeIn 0.5s ease;
-}
-
-.anime-card-inner {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  gap: 1.5rem;
-  height: 100%;
-  align-items: center;
-}
-
-.anime-img-wrap {
-  position: relative;
-  height: 100%;
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.anime-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.anime-rating {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  background: rgba(11, 14, 20, 0.85);
-  backdrop-filter: blur(4px);
-  border: 1px solid var(--accent-purple);
-  color: var(--text-primary);
-  padding: 0.3rem 0.6rem;
-  border-radius: 4px;
-  font-family: var(--font-display);
-  font-size: 0.75rem;
-  font-weight: 700;
-}
-
-.anime-details h4 {
-  font-size: 1.4rem;
-  margin-bottom: 0.25rem;
-}
-
-.anime-tag {
-  font-size: 0.8rem;
-  color: var(--accent-purple);
-  font-weight: 500;
-  display: block;
-  margin-bottom: 1rem;
-}
-
-.anime-desc {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  line-height: 1.6;
-  margin-bottom: 1.5rem;
-}
-
-.anime-meta {
-  display: flex;
-  gap: 1.5rem;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-  border-top: 1px dashed rgba(255,255,255,0.05);
-  padding-top: 1rem;
-}
-
-/* --- SKILLS SECTION --- */
-.skills-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2.5rem;
-}
-
-.skills-category {
-  padding: 2.5rem;
-}
-
-.skills-category h3 {
   font-size: 1.5rem;
-  margin-bottom: 2rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 400;
+  margin-bottom: 30px;
 }
 
-.skill-progress {
-  margin-bottom: 1.75rem;
+/* ==================== BENTO BOX GRID ==================== */
+.bento-grid {
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: minmax(250px, auto);
 }
 
-.skill-name {
+/* Intro / Avatar Bento (Spans 2x2) */
+.bento-intro {
+  grid-column: span 2;
+  grid-row: span 2;
   display: flex;
-  justify-content: space-between;
-  font-family: var(--font-display);
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(244,245,240,0.8) 100%);
+}
+
+.avatar-frame {
+  width: 200px;
+  height: 200px;
+  border-radius: 30px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  border: 4px solid white;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.avatar-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bento-intro h2 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--leaf-green);
+  margin-bottom: 15px;
+}
+
+.bento-intro p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* Skills Bento (Spans 2 columns) */
+.bento-skills {
+  grid-column: span 2;
+  background: var(--leaf-green);
+  color: white;
+}
+
+.bento-skills h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-family: var(--font-heading);
+}
+
+.skills-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-tag {
+  background: rgba(255,255,255,0.15);
+  padding: 10px 18px;
+  border-radius: 12px;
   font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  margin-bottom: 0.5rem;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255,255,255,0.1);
 }
 
-.skill-track {
-  height: 6px;
-  background: rgba(255, 255, 255, 0.04);
-  border-radius: 10px;
+/* Gaming / Hobbies Bento */
+.bento-gaming {
+  grid-column: span 1;
+  grid-row: span 2;
+  background: #0f1923; /* Valorant dark */
+  color: #ece8e1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
   overflow: hidden;
 }
 
-.skill-fill {
-  height: 100%;
-  width: 0%; /* animated via JS */
-  border-radius: 10px;
-  transition: width 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+.gaming-bg {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80') center/cover;
+  opacity: 0.2;
+  z-index: 0;
 }
 
-.fill-cyan {
-  background: var(--accent-cyan);
-  box-shadow: var(--glow-cyan);
+.bento-gaming > * {
+  position: relative;
+  z-index: 1;
 }
 
-.fill-red {
-  background: var(--accent-red);
-  box-shadow: var(--glow-red);
+.bento-gaming i {
+  font-size: 3rem;
+  color: #ff4655; /* Valorant Red */
+  margin-bottom: 15px;
 }
 
-/* --- CONTACT SECTION --- */
-.contact-wrapper {
-  display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 3rem;
+.bento-gaming h3 {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  margin-bottom: 10px;
 }
 
-.contact-info, .contact-form-container {
-  padding: 2.5rem;
-}
-
-.contact-info h3, .contact-form-container h3 {
-  font-size: 1.75rem;
-  margin-bottom: 1.5rem;
-}
-
-.contact-info p {
-  color: var(--text-secondary);
-  font-size: 1rem;
-  line-height: 1.7;
-  margin-bottom: 2.5rem;
-}
-
-.contact-details-list {
+/* Anime Bento */
+.bento-anime {
+  grid-column: span 1;
+  background: linear-gradient(135deg, #f2a68d 0%, #dca311 100%);
+  color: white;
   display: flex;
   flex-direction: column;
-  gap: 1.75rem;
-}
-
-.contact-item {
-  display: flex;
-  align-items: center;
-  gap: 1.25rem;
-}
-
-.c-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 8px;
-  background: rgba(255,255,255,0.02);
-  border: 1px solid var(--border-glass);
-  display: flex;
-  align-items: center;
   justify-content: center;
-  font-size: 1.2rem;
-}
-
-.c-label {
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.c-val {
-  font-size: 1rem;
-  font-weight: 600;
-}
-
-a.c-val:hover {
-  color: var(--accent-cyan);
-}
-
-/* Form inputs styling */
-.form-group {
-  margin-bottom: 1.5rem;
-}
-
-.form-label {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--text-secondary);
-  margin-bottom: 0.5rem;
-  letter-spacing: 0.5px;
-}
-
-.form-input, .form-textarea {
-  width: 100%;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--border-glass);
-  border-radius: 4px;
-  padding: 0.9rem 1.2rem;
-  color: var(--text-primary);
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  transition: var(--transition-smooth);
-}
-
-.form-input:focus, .form-textarea:focus {
-  outline: none;
-  background: rgba(255, 255, 255, 0.04);
-  border-color: var(--accent-red);
-  box-shadow: 0 0 10px rgba(255, 70, 85, 0.15);
-}
-
-.form-submit-btn {
-  width: 100%;
-  justify-content: center;
-  margin-top: 1rem;
-}
-
-.form-status {
-  margin-top: 1rem;
-  font-size: 0.9rem;
-  font-family: var(--font-display);
+  align-items: center;
   text-align: center;
 }
 
-.form-status.success {
-  color: var(--accent-cyan);
+.bento-anime i {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
 }
 
-.form-status.error {
-  color: var(--accent-red);
+.bento-anime h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
 }
 
-/* --- RESPONSIVE MEDIA QUERIES --- */
+/* Contact / Resume Bento */
+.bento-contact {
+  grid-column: span 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: white;
+}
+
+.bento-contact .btn {
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* Extra Photo & Avatar Bento Boxes */
+.bento-photo-1 { grid-column: span 1; }
+.bento-photo-2 { grid-column: span 1; }
+.bento-avatar { grid-column: span 2; }
+.bento-daisy { grid-column: span 2; }
+
+/* ==================== RESPONSIVE ==================== */
 @media (max-width: 1024px) {
-  .hero-title {
-    font-size: 3.25rem;
+  .hero-title { font-size: 3.5rem; }
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
-  .hero-container,
-  .about-container,
-  .hobbies-container,
-  .skills-grid,
-  .contact-wrapper {
+  .bento-intro { grid-column: span 2; }
+  .bento-skills { grid-column: span 2; }
+  .bento-gaming { grid-column: span 1; grid-row: span 1; }
+  .bento-anime { grid-column: span 1; }
+  .bento-contact { grid-column: span 2; }
+}
+
+@media (max-width: 600px) {
+  .hero-title { font-size: 2.8rem; }
+  .bento-grid {
     grid-template-columns: 1fr;
-    gap: 3rem;
   }
-  .hero-visual {
-    order: -1;
+  .bento-intro, .bento-skills, .bento-gaming, .bento-anime, .bento-contact,
+  .bento-photo-1, .bento-photo-2, .bento-avatar, .bento-daisy {
+    grid-column: span 1;
   }
-  .floating-stat {
-    display: none;
-  }
-  .v-agent-content {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    text-align: center;
-  }
-  .v-agent-quote {
-    display: inline-block;
-    border-left: none;
-    border-bottom: 2px solid var(--accent-cyan);
-    padding-left: 0;
-    padding-bottom: 0.5rem;
-  }
-  .v-agent-graphic {
-    order: -1;
-  }
-  .anime-card-inner {
-    grid-template-columns: 1fr;
-    height: auto;
-  }
-  .anime-img-wrap {
-    height: 200px;
-  }
-  .anime-slides-container {
-    height: auto;
-  }
-}
-
-@media (max-width: 480px) {
-  .hero-title {
-    font-size: 2.5rem;
-  }
-  .hero-subtitle {
-    font-size: 1.4rem;
-  }
-  .hero-actions {
-    flex-direction: column;
-  }
-  .about-highlights {
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-  .v-console-header {
-    flex-direction: column;
-    gap: 1rem;
-    align-items: flex-start;
-  }
-}
-
-/* --- EXTRA KEYFRAME ANIMATIONS --- */
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
-@keyframes spin {
-  from { transform: translate(-50%, -50%) rotate(0deg); }
-  to { transform: translate(-50%, -50%) rotate(360deg); }
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
 }

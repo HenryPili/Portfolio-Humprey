@@ -3,474 +3,163 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Humprey Colombo | Personal Portfolio</title>
-  <meta name="description" content="Personal student portfolio of Humprey Colombo, showcasing activities, quizzes, exams, and projects, integrated with a cyber-modern theme, anime, and gaming interests.">
+  <title>Humphrey Colombo | Daisy Blossom Portfolio</title>
+  <meta name="description" content="Personal student portfolio of Humphrey Colombo showcasing activities, quizzes, and exams with a beautiful bento box layout.">
   
   <!-- Global Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
   <!-- Page Specific Stylesheet -->
   <link rel="stylesheet" href="css/home.css">
   
-  <!-- FontAwesome Icons for visual flair -->
+  <!-- FontAwesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
 
-  <!-- Custom Mouse Cursor Follower -->
-  <div class="custom-cursor"></div>
-  <div class="custom-cursor-dot"></div>
-
-  <!-- NAVIGATION HEADER -->
+  <!-- FLOATING PILL NAVIGATION -->
   <header id="header">
     <div class="nav-container">
       <a href="index.html" class="logo">
-        H.COLOMBO<span class="logo-dot"></span>
+        <i class="fa-solid fa-sun logo-flower"></i> H. Colombo
       </a>
       
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
       </button>
       
       <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
+        <li class="active"><a href="index.html">Home</a></li>
         <li><a href="activities.html">Activities & Quizzes</a></li>
-        <li><a href="exams.html">Milestones & Exams</a></li>
-        <li><button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In Touch</button></li>
+        <li><a href="exams.html">Exams</a></li>
       </ul>
+      
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In Touch</button>
     </div>
   </header>
 
   <main>
-    <!-- HERO SECTION -->
+    <!-- FULL SCREEN PARALLAX HERO SECTION -->
     <section class="hero-section" id="home">
-      <!-- Glow Gradients in Background -->
-      <div class="glow-sphere sphere-1"></div>
-      <div class="glow-sphere sphere-2"></div>
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
       
-      <div class="hero-container">
-        <!-- Hero Text -->
-        <div class="hero-content reveal">
-          <div class="hero-badge">
-            <span class="badge-dot"></span> Junior Web Developer
-          </div>
-          <h1 class="hero-title">
-            Hi, I'm <br>
-            <span class="text-gradient-red">Humprey Colombo</span>
-          </h1>
-          <h2 class="hero-subtitle">
-            I am a <span class="typing-text" id="typingText"></span><span class="cursor-blink">|</span>
-          </h2>
-          <p class="hero-desc">
-            A 20-year-old junior web developer crafting responsive digital ecosystems. Combining tactical precision from Valorant, cinematic visual energy from anime, and academic foundation to engineer engaging web interfaces.
-          </p>
-          <div class="hero-actions">
-            <a href="activities.html" class="btn btn-primary">
-              <span class="btn-text">View My Works</span>
-              <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
-            </a>
-            <a href="#contact" class="btn btn-secondary">
-              <span class="btn-text">Connect</span>
-            </a>
-          </div>
-        </div>
-        
-        <!-- Hero Visual/Avatar Column -->
-        <div class="hero-visual reveal">
-          <div class="avatar-wrapper">
-            <div class="cyber-bracket bracket-top-left"></div>
-            <div class="cyber-bracket bracket-top-right"></div>
-            <div class="cyber-bracket bracket-bottom-left"></div>
-            <div class="cyber-bracket bracket-bottom-right"></div>
-            <div class="avatar-bg-glow"></div>
-            <!-- Embedded Real Photo -->
-            <img src="assets/humprey_photo.jpg" alt="Humprey Colombo Stylized Avatar" class="avatar-img">
-            <div class="avatar-radar"></div>
-          </div>
-          <!-- Tiny overlay cards to add visual depth -->
-          <div class="floating-stat stat-1 glass-panel">
-            <div class="stat-icon"><i class="fa-solid fa-bolt text-gradient-red"></i></div>
-            <div>
-              <div class="stat-label">Valorant Rank</div>
-              <div class="stat-val">Radiant Developer</div>
-            </div>
-          </div>
-          <div class="floating-stat stat-2 glass-panel">
-            <div class="stat-icon"><i class="fa-solid fa-heart text-gradient-purple"></i></div>
-            <div>
-              <div class="stat-label">Anime Watcher</div>
-              <div class="stat-val">1000+ Hrs</div>
-            </div>
-          </div>
-        </div>
+      <div class="hero-content reveal">
+        <div class="hero-badge">Welcome to my Digital Garden</div>
+        <h1 class="hero-title">
+          Hi, I'm <span>Humphrey Colombo</span>
+        </h1>
+        <h2 class="hero-subtitle">
+          I am a <span class="typing-text" id="typingText"></span><span class="cursor-blink">|</span>
+        </h2>
+        <a href="#bento" class="btn btn-primary">
+          <span class="btn-text">Explore My World</span>
+          <span class="btn-icon"><i class="fa-solid fa-arrow-down"></i></span>
+        </a>
       </div>
     </section>
 
-    <!-- ABOUT ME SECTION -->
-    <section class="section about-section" id="about">
-      <h2 class="section-title reveal">The Developer Blueprint</h2>
-      <div class="about-container">
+    <!-- BENTO BOX CONTENT GRID -->
+    <section class="section" id="bento" style="padding-top: 4rem;">
+      <div class="section-header reveal">
+        <h2>About Me</h2>
+        <p>A glimpse into my life, skills, and passions</p>
+      </div>
+
+      <div class="bento-container bento-grid">
         
-        <div class="about-text glass-panel reveal">
-          <h3>Personal Details</h3>
-          <p>
-            I am Humprey Colombo, a 20-year-old tech-creator currently exploring the endless possibilities of web technology. I enjoy bridging the gap between solid structures and dynamic visuals. My academic journey focuses on converting theory into functional, beautiful solutions that scale across screens.
+        <!-- Intro Bento Box -->
+        <div class="bento-card bento-intro reveal">
+          <div class="avatar-frame">
+            <!-- Using the real student photo -->
+            <img src="assets/humprey_photo.jpg" alt="Humphrey Colombo">
+          </div>
+          <h2>Humphrey V. Colombo</h2>
+          <p style="margin-bottom: 10px; color: var(--leaf-green); font-weight: 600;">
+            <i class="fa-solid fa-location-dot"></i> Green Valley, San Nicolas 3 Bacoor City, Cavite
           </p>
           <p>
-            Whether optimizing CSS grids for responsive harmony or debugging JavaScript modules for seamless interactivity, I approach every project with detail and focus. My goal is to build software that not only operates properly but also delivers highly engaging, premium interactive user experiences.
+            I am a 20-year-old student aiming to gain practical experience in the IT field. 
+            My goal is to apply my knowledge in computer hardware and continue improving my programming skills, 
+            in order to grow into a skilled IT specialist in the future.
           </p>
-          
-          <div class="about-highlights">
-            <div class="highlight-item">
-              <span class="hl-num text-gradient-red">20</span>
-              <span class="hl-text">Years Young</span>
-            </div>
-            <div class="highlight-item">
-              <span class="hl-num text-gradient-cyan">100%</span>
-              <span class="hl-text">Responsive Ready</span>
-            </div>
-            <div class="highlight-item">
-              <span class="hl-num text-gradient-purple">10+</span>
-              <span class="hl-text">Course Activities</span>
-            </div>
-          </div>
         </div>
-        
-        <div class="about-stats glass-panel reveal">
-          <h3>Core Specialties</h3>
-          
-          <div class="specialty-card">
-            <div class="spec-header">
-              <span class="spec-icon"><i class="fa-solid fa-code text-gradient-cyan"></i></span>
-              <h4>Dynamic Frontend</h4>
-            </div>
-            <p>Creating semantic structure and rich interactive layers using HTML5 and modern ES6+ Javascript.</p>
-          </div>
-          
-          <div class="specialty-card">
-            <div class="spec-header">
-              <span class="spec-icon"><i class="fa-solid fa-palette text-gradient-red"></i></span>
-              <h4>Premium CSS Styling</h4>
-            </div>
-            <p>Sculpting complex grid/flex layouts, interactive hover variables, transitions, and keyframe animations.</p>
-          </div>
-          
-          <div class="specialty-card">
-            <div class="spec-header">
-              <span class="spec-icon"><i class="fa-solid fa-gamepad text-gradient-purple"></i></span>
-              <h4>Creative UI/UX Fusions</h4>
-            </div>
-            <p>Injecting anime aesthetics, gamer dynamics, and high-performance micro-interactions into academic works.</p>
-          </div>
-        </div>
-        
-      </div>
-    </section>
 
-    <!-- HOBBIES & INTERESTS SECTION -->
-    <section class="section hobbies-section" id="hobbies">
-      <h2 class="section-title reveal">Hobbies & Hype</h2>
-      
-      <!-- Valorant Custom Agent Dashboard (Unique Feature) -->
-      <div class="hobbies-container">
-        
-        <!-- Valorant Character Console -->
-        <div class="valorant-console glass-panel reveal">
-          <div class="v-console-header">
-            <div class="v-brand">
-              <i class="fa-solid fa-crosshairs"></i> VALORANT TACTICAL CARDS
-            </div>
-            <div class="v-tabs">
-              <button class="v-tab active" data-agent="jett">JETT</button>
-              <button class="v-tab" data-agent="reyna">REYNA</button>
-            </div>
-          </div>
-          
-          <div class="v-agent-display">
-            <!-- Jett Display (Default) -->
-            <div class="v-agent-content active" id="agent-jett">
-              <div class="v-agent-info">
-                <span class="v-agent-role">DUELIST / WIND CATCHER</span>
-                <h3 class="v-agent-name text-gradient-cyan">AGENT JETT</h3>
-                <blockquote class="v-agent-quote">"Think you can keep up? Let's show them how it's done."</blockquote>
-                <div class="v-agent-stats">
-                  <div class="v-stat-row">
-                    <span>Aim Precision</span>
-                    <div class="v-stat-bar"><div class="v-bar-fill" style="width: 85%"></div></div>
-                  </div>
-                  <div class="v-stat-row">
-                    <span>CSS Agility</span>
-                    <div class="v-stat-bar"><div class="v-bar-fill" style="width: 95%"></div></div>
-                  </div>
-                  <div class="v-stat-row">
-                    <span>Tactical Focus</span>
-                    <div class="v-stat-bar"><div class="v-bar-fill" style="width: 80%"></div></div>
-                  </div>
-                </div>
-              </div>
-              <div class="v-agent-graphic">
-                <div class="v-ring ring-cyan"></div>
-                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&q=80&w=400" alt="Tactical Gaming Visual Jett" class="v-graphic-img">
-              </div>
-            </div>
-
-            <!-- Reyna Display -->
-            <div class="v-agent-content" id="agent-reyna">
-              <div class="v-agent-info">
-                <span class="v-agent-role">DUELIST / EMPRESS</span>
-                <h3 class="v-agent-name text-gradient-red">AGENT REYNA</h3>
-                <blockquote class="v-agent-quote">"They are nothing to me. Unleash the Empress!"</blockquote>
-                <div class="v-agent-stats">
-                  <div class="v-stat-row">
-                    <span>Soul Harvest</span>
-                    <div class="v-stat-bar"><div class="v-bar-fill fill-red" style="width: 90%"></div></div>
-                  </div>
-                  <div class="v-stat-row">
-                    <span>JS Interactivity</span>
-                    <div class="v-stat-bar"><div class="v-bar-fill fill-red" style="width: 92%"></div></div>
-                  </div>
-                  <div class="v-stat-row">
-                    <span>Clutch Capacity</span>
-                    <div class="v-stat-bar"><div class="v-bar-fill fill-red" style="width: 95%"></div></div>
-                  </div>
-                </div>
-              </div>
-              <div class="v-agent-graphic">
-                <div class="v-ring ring-red"></div>
-                <img src="https://images.unsplash.com/photo-1553481187-be93c21490a9?auto=format&fit=crop&q=80&w=400" alt="Tactical Gaming Visual Reyna" class="v-graphic-img">
-              </div>
-            </div>
+        <!-- Skills Bento Box -->
+        <div class="bento-card bento-skills reveal">
+          <h3><i class="fa-solid fa-screwdriver-wrench"></i> Hardware & IT Skills</h3>
+          <div class="skills-wrapper">
+            <span class="skill-tag">Creating Ethernet Cables</span>
+            <span class="skill-tag">Bootable Flash Drives</span>
+            <span class="skill-tag">PC Assembly/Disassembly</span>
+            <span class="skill-tag">OS Installation</span>
+            <span class="skill-tag">Network Cabling</span>
+            <span class="skill-tag">Maintenance & Repair</span>
+            <span class="skill-tag">Diagnosing System Faults</span>
           </div>
         </div>
 
-        <!-- Anime Watchlist Tracker -->
-        <div class="anime-console glass-panel reveal">
-          <div class="anime-header">
-            <span class="anime-brand"><i class="fa-solid fa-tv"></i> OTaku SHOGUN</span>
-            <div class="anime-nav">
-              <button class="anime-arrow prev"><i class="fa-solid fa-chevron-left"></i></button>
-              <button class="anime-arrow next"><i class="fa-solid fa-chevron-right"></i></button>
-            </div>
-          </div>
-          
-          <div class="anime-slides-container">
-            <!-- Slides are cycled via JS -->
-            <div class="anime-slider">
-              <!-- Slide 1 -->
-              <div class="anime-slide active">
-                <div class="anime-card-inner">
-                  <div class="anime-img-wrap">
-                    <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&q=80&w=500" alt="Jujutsu Kaisen Anime Card" class="anime-img">
-                    <span class="anime-rating">9.6 / 10</span>
-                  </div>
-                  <div class="anime-details">
-                    <h4>Solo Leveling</h4>
-                    <span class="anime-tag">Action / Fantasy</span>
-                    <p class="anime-desc">"From E-Rank to the shadow monarch. Jin-Woo's growth mirrors the journey of a developer starting from syntax basics to architecting entire platforms."</p>
-                    <div class="anime-meta">
-                      <span>Status: Completed</span>
-                      <span>Hype Rank: S-Tier</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              
-              <!-- Slide 2 -->
-              <div class="anime-slide">
-                <div class="anime-card-inner">
-                  <div class="anime-img-wrap">
-                    <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=500" alt="Demon Slayer Anime Card" class="anime-img">
-                    <span class="anime-rating">9.4 / 10</span>
-                  </div>
-                  <div class="anime-details">
-                    <h4>Jujutsu Kaisen</h4>
-                    <span class="anime-tag">Supernatural / Combat</span>
-                    <p class="anime-desc">"High-fidelity visual production that fuels my desire for beautiful, fluid, high-frame-rate CSS keyframe animations and interactive UI flows."</p>
-                    <div class="anime-meta">
-                      <span>Status: Season 2 Complete</span>
-                      <span>Hype Rank: S-Tier</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <!-- Gaming Bento Box -->
+        <div class="bento-card bento-gaming reveal">
+          <div class="gaming-bg"></div>
+          <i class="fa-solid fa-gamepad"></i>
+          <h3>Valorant Player</h3>
+          <p>Sharpening focus and reflexes. Mains: Jett & Reyna.</p>
         </div>
 
-      </div>
-    </section>
+        <!-- Anime Bento Box -->
+        <div class="bento-card bento-anime reveal">
+          <i class="fa-solid fa-tv"></i>
+          <h3>Anime Fan</h3>
+          <p>Solo Leveling & Jujutsu Kaisen enthusiast.</p>
+        </div>
 
-    <!-- SKILLS SECTION -->
-    <section class="section skills-section" id="skills">
-      <h2 class="section-title reveal">Skill Calibration</h2>
-      <div class="skills-grid">
-        
-        <!-- Frontend Development -->
-        <div class="skills-category glass-panel reveal">
-          <h3><i class="fa-solid fa-laptop-code text-gradient-cyan"></i> Frontend Foundation</h3>
-          
-          <div class="skill-progress">
-            <div class="skill-name">
-              <span>HTML5 Semantic Markup</span>
-              <span>95%</span>
-            </div>
-            <div class="skill-track"><div class="skill-fill fill-cyan" data-width="95%"></div></div>
-          </div>
-          
-          <div class="skill-progress">
-            <div class="skill-name">
-              <span>CSS3 Flexbox & CSS Grid</span>
-              <span>90%</span>
-            </div>
-            <div class="skill-track"><div class="skill-fill fill-cyan" data-width="90%"></div></div>
-          </div>
-          
-          <div class="skill-progress">
-            <div class="skill-name">
-              <span>Vanilla ES6 JavaScript</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-track"><div class="skill-fill fill-cyan" data-width="85%"></div></div>
-          </div>
+        <!-- Contact Bento Box -->
+        <div class="bento-card bento-contact reveal" id="contact">
+          <h3><i class="fa-solid fa-address-book" style="color: var(--daisy-gold); font-size: 2rem; margin-bottom: 10px;"></i></h3>
+          <h3>Let's Connect</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Feel free to reach out for IT support or projects.</p>
+          <p style="font-weight: 600; color: var(--leaf-green); margin-bottom: 5px;"><i class="fa-solid fa-phone"></i> 0945 446 5902</p>
+          <a href="mailto:humphreyv.colombo5@gmail.com" class="btn btn-primary" style="margin-top: 10px; width: 100%;"><i class="fa-solid fa-envelope"></i> Email Me</a>
         </div>
-        
-        <!-- Tools & Workflow -->
-        <div class="skills-category glass-panel reveal">
-          <h3><i class="fa-solid fa-screwdriver-wrench text-gradient-red"></i> Workspace Tools</h3>
-          
-          <div class="skill-progress">
-            <div class="skill-name">
-              <span>Responsive Web Layouts</span>
-              <span>92%</span>
-            </div>
-            <div class="skill-track"><div class="skill-fill fill-red" data-width="92%"></div></div>
-          </div>
-          
-          <div class="skill-progress">
-            <div class="skill-name">
-              <span>Git & GitHub Control</span>
-              <span>80%</span>
-            </div>
-            <div class="skill-track"><div class="skill-fill fill-red" data-width="80%"></div></div>
-          </div>
-          
-          <div class="skill-progress">
-            <div class="skill-name">
-              <span>User Interface & Design</span>
-              <span>85%</span>
-            </div>
-            <div class="skill-track"><div class="skill-fill fill-red" data-width="85%"></div></div>
-          </div>
-        </div>
-        
-      </div>
-    </section>
 
-    <!-- CONTACT SECTION -->
-    <section class="section contact-section" id="contact">
-      <h2 class="section-title reveal">Signal Transmission</h2>
-      
-      <div class="contact-wrapper">
-        <div class="contact-info glass-panel reveal">
-          <h3>Let's Collaborate</h3>
-          <p>
-            Interested in starting a project, sharing academic files, or discussing anime strategies? Send me a signal! I am always open to exploring new concepts, projects, or gaming parties.
-          </p>
-          <div class="contact-details-list">
-            <div class="contact-item">
-              <span class="c-icon"><i class="fa-solid fa-envelope text-gradient-cyan"></i></span>
-              <div>
-                <div class="c-label">Email Me</div>
-                <a href="mailto:humprey.colombo@gmail.com" class="c-val">humprey.colombo@gmail.com</a>
-              </div>
-            </div>
-            <div class="contact-item">
-              <span class="c-icon"><i class="fa-solid fa-location-dot text-gradient-red"></i></span>
-              <div>
-                <div class="c-label">Location</div>
-                <span class="c-val">Manila, Philippines</span>
-              </div>
-            </div>
-            <div class="contact-item">
-              <span class="c-icon"><i class="fa-solid fa-gamepad text-gradient-purple"></i></span>
-              <div>
-                <div class="c-label">Riot ID</div>
-                <span class="c-val">Humprey#VAL</span>
-              </div>
-            </div>
-          </div>
+        <!-- Photo 1 Bento Box -->
+        <div class="bento-card bento-photo-1 reveal" style="padding: 0; overflow: hidden;">
+          <img src="assets/63229844-32ef-4e1d-9ed6-611f36bbd802.jfif" alt="Achievement" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
         </div>
-        
-        <div class="contact-form-container glass-panel reveal">
-          <form id="contactForm" onsubmit="return false;">
-            <div class="form-group">
-              <label for="formName" class="form-label">Identified Agent Name</label>
-              <input type="text" id="formName" class="form-input" placeholder="e.g. Sage, Phoenix or your real name" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="formEmail" class="form-label">Transmission Channel (Email)</label>
-              <input type="email" id="formEmail" class="form-input" placeholder="email@address.com" required>
-            </div>
-            
-            <div class="form-group">
-              <label for="formMsg" class="form-label">Signal Content</label>
-              <textarea id="formMsg" class="form-textarea" placeholder="Hello Humprey! Let's collaborate..." rows="5" required></textarea>
-            </div>
-            
-            <button type="submit" class="btn btn-primary form-submit-btn">
-              <span class="btn-text">Transmit Signal</span>
-              <span class="btn-icon"><i class="fa-solid fa-paper-plane"></i></span>
-            </button>
-            <div class="form-status" id="formStatus"></div>
-          </form>
+
+        <!-- Photo 2 Bento Box -->
+        <div class="bento-card bento-photo-2 reveal" style="padding: 0; overflow: hidden;">
+          <img src="assets/2006245f-2ec7-4e0e-ad35-8269c4ecde13.jfif" alt="Life" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
         </div>
+
+        <!-- Avatar Art Bento Box -->
+        <div class="bento-card bento-avatar reveal" style="display: flex; align-items: center; justify-content: center; background: white;">
+          <img src="assets/46061561-1607-4464-ac4d-de332483c010.jfif" alt="Avatar Art" style="max-height: 180px; object-fit: contain;">
+        </div>
+
+        <!-- New Daisy Photo Bento Box -->
+        <div class="bento-card bento-daisy reveal" style="padding: 0; overflow: hidden; display: flex; justify-content: center; align-items: center;">
+          <img src="assets/istockphoto-1313637078-170667a.jpg" alt="Daisy Flower Field" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+        </div>
+
       </div>
     </section>
   </main>
 
   <!-- FOOTER -->
   <footer>
-    <div class="footer-container">
-      <div class="footer-brand">
-        <h3>H.COLOMBO<span class="logo-dot"></span></h3>
-        <p class="footer-desc">
-          Engineering creative frontend solutions, blending digital artistry with educational milestones. Exploring the boundaries of CSS and JavaScript.
-        </p>
-        <div class="footer-socials">
-          <a href="#" class="social-icon" aria-label="Github"><i class="fa-brands fa-github"></i></a>
-          <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-          <a href="#" class="social-icon" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
-          <a href="#" class="social-icon" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
-        </div>
-      </div>
-      
-      <div class="footer-links">
-        <h4>Navigation</h4>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="activities.html">Activities & Quizzes</a></li>
-          <li><a href="exams.html">Milestones & Exams</a></li>
-          <li><a href="#about">Blueprint</a></li>
-        </ul>
-      </div>
-      
-      <div class="footer-contact">
-        <h4>Quick Intel</h4>
-        <p><i class="fa-solid fa-envelope"></i> humprey.colombo@gmail.com</p>
-        <p><i class="fa-solid fa-user-clock"></i> 20 Years Old</p>
-        <p><i class="fa-solid fa-crosshairs"></i> Valorant Fanatic</p>
-      </div>
+    <div class="footer-brand">
+      <i class="fa-solid fa-sun"></i> H. Colombo
     </div>
-    
-    <div class="footer-bottom">
-      <p>&copy; 2026 Humprey Colombo. Crafted with pure HTML, CSS, and JS.</p>
-      <div class="footer-bottom-links">
-        <a href="#">Privacy Protocol</a>
-        <a href="#">Security Nodes</a>
-      </div>
+    <p class="footer-text">
+      Growing into a skilled IT specialist.
+    </p>
+    <div class="socials">
+      <a href="#" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
     </div>
+    <p style="margin-top: 2rem; font-size: 0.85rem; color: #a1a59b;">&copy; 2026 Humphrey Colombo. Designed with purpose.</p>
   </footer>
 
   <!-- Page Specific Script -->

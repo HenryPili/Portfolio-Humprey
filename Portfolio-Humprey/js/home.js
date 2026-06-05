@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1. TYPING SUBTITLE EFFECT
   const typingElement = document.getElementById('typingText');
   if (typingElement) {
-    const words = ["Junior Web Developer", "Valorant Duelist", "Anime Enthusiast", "Creative Builder"];
+    const words = ["Student Developer 🌱", "Creative Builder", "Daisy Enthusiast 🌼", "Lifelong Learner"];
     let wordIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setTimeout(type, 1000); // Initial delay
   }
 
-  // 2. VALORANT AGENT TAB SELECTOR
+  // 2. AGENT TAB SELECTOR (Hobbies section)
   const agentTabs = document.querySelectorAll('.v-tab');
   const agentContents = document.querySelectorAll('.v-agent-content');
 
@@ -141,18 +141,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Loading state
       submitBtn.disabled = true;
-      submitBtnText.textContent = "Transmitting...";
+      submitBtnText.textContent = "Sending...";
       submitBtnIcon.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i>`;
       formStatus.className = "form-status";
       formStatus.textContent = "";
 
-      // Simulate a server transmitting lag (1.5 seconds)
+      // Simulate server response (1.5 seconds)
       setTimeout(() => {
         const nameVal = document.getElementById('formName').value.trim();
         
-        // Dynamic success prompt
+        // Success message
         formStatus.classList.add('success');
-        formStatus.innerHTML = `<i class="fa-solid fa-circle-check"></i> Transmission successful! Thank you, Agent <strong>${nameVal}</strong>. Humprey has received your signal.`;
+        formStatus.innerHTML = `<i class="fa-solid fa-circle-check"></i> Message sent successfully! Thank you, <strong>${nameVal}</strong>. 🌼 Humprey will get back to you soon.`;
         
         // Reset form inputs
         contactForm.reset();
