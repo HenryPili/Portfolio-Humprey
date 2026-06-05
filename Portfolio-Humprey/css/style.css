@@ -194,21 +194,23 @@ header {
 }
 
 .bento-card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(25px);
-  -webkit-backdrop-filter: blur(25px);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--border-radius-lg);
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  border-right: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: var(--border-radius-xl);
   padding: 40px;
-  box-shadow: var(--shadow-soft);
-  transition: var(--transition);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.5s ease;
   position: relative;
   overflow: hidden;
 }
 
 .bento-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-hover);
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(72, 114, 67, 0.1), inset 0 0 0 1px rgba(255, 255, 255, 0.8);
 }
 
 /* Buttons */
@@ -228,14 +230,16 @@ header {
 }
 
 .btn-primary {
-  background: var(--leaf-green);
+  background: linear-gradient(135deg, var(--leaf-green) 0%, #365732 100%);
   color: white;
+  box-shadow: 0 4px 15px rgba(72, 114, 67, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .btn-primary:hover {
-  background: #365732;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(72, 114, 67, 0.3);
+  background: linear-gradient(135deg, #4d7a48 0%, #2a4427 100%);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(72, 114, 67, 0.4);
 }
 
 /* Section Headers */
