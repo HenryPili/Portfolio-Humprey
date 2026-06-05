@@ -1,50 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Humphrey Colombo | Daisy Blossom Portfolio</title>
-  <!-- Favicon -->
+
   <link rel="icon" type="image/png" href="assets/64e07b6f-229e-4d0e-88db-d332a4c5ba3e-removebg-preview.png">
-  <meta name="description" content="Personal student portfolio of Humphrey Colombo showcasing activities, quizzes, and exams with a beautiful bento box layout.">
-  
-  <!-- Global Stylesheet -->
+  <meta name="description"
+    content="Personal student portfolio of Humphrey Colombo showcasing activities, quizzes, and exams with a beautiful bento box layout.">
+
+
   <link rel="stylesheet" href="css/style.css">
-  <!-- Page Specific Stylesheet -->
   <link rel="stylesheet" href="css/home.css">
-  
-  <!-- FontAwesome Icons -->
+
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
-  <!-- FLOATING PILL NAVIGATION -->
+
   <header id="header">
     <div class="nav-container">
       <a href="index.html" class="logo">
         <i class="fa-solid fa-sun logo-flower"></i> H. Colombo
       </a>
-      
+
       <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
         <i class="fa-solid fa-bars"></i>
       </button>
-      
+
       <ul class="nav-links" id="navLinks">
         <li class="active"><a href="index.html">Home</a></li>
         <li><a href="activities.html">Activities & Quizzes</a></li>
         <li><a href="exams.html">Exams</a></li>
       </ul>
-      
-      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In Touch</button>
+
+      <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In
+        Touch</button>
     </div>
   </header>
 
   <main>
-    <!-- FULL SCREEN PARALLAX HERO SECTION -->
+
     <section class="hero-section" id="home">
       <div class="hero-bg"></div>
       <div class="hero-overlay"></div>
-      
+
       <div class="hero-content reveal">
         <div class="hero-badge">Welcome to my Digital Garden</div>
         <h1 class="hero-title">
@@ -60,7 +63,6 @@
       </div>
     </section>
 
-    <!-- BENTO BOX CONTENT GRID -->
     <section class="section" id="bento" style="padding-top: 4rem;">
       <div class="section-header reveal">
         <h2>About Me</h2>
@@ -68,11 +70,11 @@
       </div>
 
       <div class="bento-container bento-grid">
-        
-        <!-- Intro Bento Box -->
+
+
         <div class="bento-card bento-intro reveal">
           <div class="avatar-frame">
-            <!-- Using the real student photo -->
+
             <img src="assets/humprey_photo.jpg" alt="Humphrey Colombo">
           </div>
           <h2>Humphrey V. Colombo</h2>
@@ -80,13 +82,13 @@
             <i class="fa-solid fa-location-dot"></i> Green Valley, San Nicolas 3 Bacoor City, Cavite
           </p>
           <p>
-            I am a 20-year-old student aiming to gain practical experience in the IT field. 
-            My goal is to apply my knowledge in computer hardware and continue improving my programming skills, 
+            I am a 20-year-old student aiming to gain practical experience in the IT field.
+            My goal is to apply my knowledge in computer hardware and continue improving my programming skills,
             in order to grow into a skilled IT specialist in the future.
           </p>
         </div>
 
-        <!-- Skills Bento Box -->
+
         <div class="bento-card bento-skills reveal">
           <h3><i class="fa-solid fa-screwdriver-wrench"></i> Hardware & IT Skills</h3>
           <div class="skills-wrapper">
@@ -100,7 +102,7 @@
           </div>
         </div>
 
-        <!-- Gaming Bento Box -->
+
         <div class="bento-card bento-gaming reveal">
           <div class="gaming-bg"></div>
           <i class="fa-solid fa-gamepad"></i>
@@ -108,40 +110,53 @@
           <p>Sharpening focus and reflexes. Mains: Jett & Reyna.</p>
         </div>
 
-        <!-- Anime Bento Box -->
+
         <div class="bento-card bento-anime reveal">
           <i class="fa-solid fa-tv"></i>
           <h3>Anime Fan</h3>
           <p>Solo Leveling & Jujutsu Kaisen enthusiast.</p>
         </div>
 
-        <!-- Contact Bento Box -->
+
         <div class="bento-card bento-contact reveal" id="contact">
-          <h3><i class="fa-solid fa-address-book" style="color: var(--daisy-gold); font-size: 2rem; margin-bottom: 10px;"></i></h3>
+          <h3><i class="fa-solid fa-address-book"
+              style="color: var(--daisy-gold); font-size: 2rem; margin-bottom: 10px;"></i></h3>
           <h3>Let's Connect</h3>
-          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Feel free to reach out for IT support or projects.</p>
-          <p style="font-weight: 600; color: var(--leaf-green); margin-bottom: 5px;"><i class="fa-solid fa-phone"></i> 0945 446 5902</p>
-          <a href="mailto:humphreyv.colombo5@gmail.com" class="btn btn-primary" style="margin-top: 10px; width: 100%;"><i class="fa-solid fa-envelope"></i> Email Me</a>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Feel free to reach out for IT
+            support or projects.</p>
+          <p style="font-weight: 600; color: var(--leaf-green); margin-bottom: 5px;"><i class="fa-solid fa-phone"></i>
+            0945 446 5902</p>
+          <a href="mailto:humphreyv.colombo5@gmail.com" class="btn btn-primary"
+            style="margin-top: 10px; width: 100%;"><i class="fa-solid fa-envelope"></i> Email Me</a>
         </div>
 
-        <!-- Photo 1 Bento Box -->
+
         <div class="bento-card bento-photo-1 reveal" style="padding: 0; overflow: hidden;">
-          <img src="assets/63229844-32ef-4e1d-9ed6-611f36bbd802.jfif" alt="Achievement" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="assets/63229844-32ef-4e1d-9ed6-611f36bbd802.jfif" alt="Achievement"
+            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;"
+            onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
         </div>
 
-        <!-- Photo 2 Bento Box -->
+
         <div class="bento-card bento-photo-2 reveal" style="padding: 0; overflow: hidden;">
-          <img src="assets/2006245f-2ec7-4e0e-ad35-8269c4ecde13.jfif" alt="Life" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+          <img src="assets/2006245f-2ec7-4e0e-ad35-8269c4ecde13.jfif" alt="Life"
+            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;"
+            onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
         </div>
 
-        <!-- Avatar Art Bento Box -->
-        <div class="bento-card bento-avatar reveal" style="display: flex; align-items: center; justify-content: center; background: white;">
-          <img src="assets/46061561-1607-4464-ac4d-de332483c010.jfif" alt="Avatar Art" style="max-height: 180px; object-fit: contain;">
+
+        <div class="bento-card bento-avatar reveal"
+          style="display: flex; align-items: center; justify-content: center; background: white;">
+          <img src="assets/46061561-1607-4464-ac4d-de332483c010.jfif" alt="Avatar Art"
+            style="max-height: 180px; object-fit: contain;">
         </div>
 
-        <!-- New Daisy Photo Bento Box -->
-        <div class="bento-card bento-daisy reveal" style="padding: 0; overflow: hidden; display: flex; justify-content: center; align-items: center;">
-          <img src="assets/istockphoto-1313637078-170667a.jpg" alt="Daisy Flower Field" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;" onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
+
+        <div class="bento-card bento-daisy reveal"
+          style="padding: 0; overflow: hidden; display: flex; justify-content: center; align-items: center;">
+          <img src="assets/istockphoto-1313637078-170667a.jpg" alt="Daisy Flower Field"
+            style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease;"
+            onmouseover="this.style.transform='scale(1.08)'" onmouseout="this.style.transform='scale(1)'">
         </div>
 
       </div>
@@ -161,12 +176,14 @@
       <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
       <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
     </div>
-    <p style="margin-top: 2rem; font-size: 0.85rem; color: #a1a59b;">&copy; 2026 Humphrey Colombo. Designed with purpose.</p>
+    <p style="margin-top: 2rem; font-size: 0.85rem; color: #a1a59b;">&copy; 2026 Humphrey Colombo. Designed with
+      purpose.</p>
   </footer>
 
-  <!-- Page Specific Script -->
+
   <script src="js/home.js"></script>
-  <!-- Global Script -->
+
   <script src="js/main.js"></script>
 </body>
+
 </html>
